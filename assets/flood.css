@@ -1,0 +1,33 @@
+.flood-comparison {
+  margin: 2.3rem 0;
+  padding: clamp(1rem, 3vw, 2.1rem);
+  background: #f7f8fa;
+  border: 1px solid #d9dbde;
+  border-radius: 5px;
+}
+.flood-comparison h2 { margin-top: 0; }
+.flood-comparison > p { max-width: 70ch; }
+.flood-controls { display: flex; flex-wrap: wrap; gap: .8rem 1.25rem; margin: 1.25rem 0; }
+.flood-controls label { display: grid; gap: .35rem; font-size: .9rem; font-weight: 600; }
+.flood-controls select {
+  color: inherit; font: inherit; background-color: white; border: 1px solid #aeb6c0;
+  border-radius: .35rem; padding: .45rem 2.25rem .45rem .6rem; max-width: 100%;
+}
+.flood-comparison h3 { font-size: 1.15rem; margin: 1.35rem 0 .7rem; }
+.flood-bars { padding: 0; margin: 0; max-width: 54rem; list-style: none; }
+.flood-bars li { display: grid; grid-template-columns: 6.2rem minmax(1.3rem,1fr) 3.7rem; gap: .6rem; align-items: center; padding: .26rem 0; }
+.flood-bars strong { text-align: right; font-variant-numeric: tabular-nums; font-size: .94rem; }
+.flood-track { display: block; position: relative; height: .72rem; background: #e3e6eb; border-radius: 2px; }
+.flood-track i { display: block; height: 100%; border-radius: inherit; background: #48658b; }
+.show-reference .flood-track::after { content: ""; position: absolute; left: var(--reference); top: -3px; bottom: -3px; border-left: 2px solid #242c3b; }
+.flood-comparison [data-flood-note], .flood-comparison .flood-source { font-size: .9rem; color: #4f5968; }
+.flood-comparison details { margin: 1.4rem 0 .5rem; }
+.flood-comparison summary { cursor: pointer; font-weight: 600; }
+.flood-table { overflow-x: auto; max-width: 100%; }
+.flood-table table { border-collapse: collapse; font-size: .9rem; width: 100%; margin-top: .65rem; }
+.flood-table caption { padding: .45rem 0; text-align: left; }
+.flood-table th, .flood-table td { padding: .35rem .5rem; text-align: left; white-space: nowrap; border-bottom: 1px solid #d9dbde; font-variant-numeric: tabular-nums; }
+.flood-source { margin: .8rem 0 0; }
+@media (max-width: 420px) {
+  .flood-bars li { font-size: .9rem; grid-template-columns: 5.25rem minmax(1rem,1fr) 3.1rem; gap: .3rem; }
+}

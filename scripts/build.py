@@ -23,6 +23,7 @@ def link(url, label, cls=''):
 
 profile = read(CONTENT / 'profile.json')
 preview_names = read(CONTENT / 'previews.json')
+preview_version = sha256((ROOT/'assets/previews.js').read_text(encoding='utf-8').encode('utf-8')).hexdigest()[:8]
 export_previews(ROOT)
 topics = {t['id']: t for t in read(CONTENT / 'topics.json')}
 papers = sorted((read(p) for p in (CONTENT / 'papers').glob('*.json')), key=lambda p: (-p['year'], p.get('rank', 99), p['title']))
@@ -115,7 +116,10 @@ def page(path,title,current,body,description='',meta=''):
  style=['site']+(['stories'] if 'data-story=' in body else [])+['design','research','studies']+(['showcase'] if shelf else [])
  if current=='CV':style.append('cv')
  links=''.join(f'<link rel="stylesheet" href="{base}assets/{n}.css">' for n in style)
- js=''.join(f'<script defer src="{base}assets/{n}.js"></script>' for n in scripts)
+ def script(name):
+  suffix=f'?v={preview_version}' if name=='previews' else ''
+  return f'<script defer src="{base}assets/{name}.js{suffix}"></script>'
+ js=''.join(script(n) for n in scripts)
  menus=''.join('<a href="'+prefix+dst+'"'+(' aria-current="page"' if name==current else '')+'>'+T(name,navlabels[name])+'</a>' for name,dst in nav.items())
  switch=''.join(f'<button data-theme-choice="{k}" role="menuitemradio">{v}</button>' for k,v in [('system',T('Use system','跟随系统')),('light',T('Light','浅色')),('dark',T('Dark','深色'))])
  # Resolve the palette before the first stylesheet paints.

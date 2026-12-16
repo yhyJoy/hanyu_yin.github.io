@@ -291,7 +291,7 @@ function painter(canvas,id,images){
  return u=>{rect(0,0,360,190,navy);draw[id](u)};
 }
 
-let active,observer,hoverTimer;
+let active,observer,hoverTimer,hoverY;
 function cancelHover(){
  clearTimeout(hoverTimer);
  hoverTimer=null;
@@ -396,6 +396,7 @@ for(const el of reels){
  // Arm the timer only for actual mouse motion over a cover.
  el.addEventListener('pointermove',e=>{
   if(e.pointerType!=='mouse'||!hover.matches||motion.matches||el.offsetWidth<214||active?.source===el||dismissed||hoverTimer||e.buttons)return;
+  hoverY=window.scrollY;
   hoverTimer=setTimeout(()=>{
    hoverTimer=null;
    if(el.matches(':hover')&&!document.hidden&&active?.source!==el)start(el,true);
@@ -415,9 +416,15 @@ for(const el of reels){
  };
  exit.onclick=()=>{dismissed=true;stop(true)};
 }
-document.addEventListener('scroll',()=>{
+function stopHover(){
  cancelHover();
  if(active?.mouse)stop();
+}
+document.addEventListener('wheel',stopHover,{passive:true});
+document.addEventListener('scroll',()=>{
+ // Web fonts can shift the page by a few pixels while the preview loads.
+ // Leave scroll anchoring alone if the cursor is still over the same cover.
+ if(Math.abs(window.scrollY-hoverY)>24)stopHover();
 },{passive:true});
 document.addEventListener('pointerdown',e=>{
  cancelHover();

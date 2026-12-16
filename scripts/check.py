@@ -121,6 +121,21 @@ for folder in ('', 'research', 'publications', 'resources', 'cv'):
 for topic in read(ROOT / 'content/topics.json'):
     add_route(Path('research') / topic['id'] / 'index.html')
 papers = [read(path) for path in (ROOT / 'content/papers').glob('*.json')]
+previews = read(ROOT / 'content/previews.json')
+renderer = (ROOT / 'assets/previews.js').read_text(encoding='utf-8')
+for key, labels in previews.items():
+    if not any(p['id'] == key for p in papers) or f"'{key}'(u)" not in renderer:
+        issues.append(f'Missing study or cover preview for {key}')
+    if len(labels) != 2 or not all(isinstance(s, str) and s.strip() for s in labels):
+        issues.append(f'Preview needs both captions for {key}')
+for resource in re.findall(r"'((?:covers|figures|stories)/[^']+\.webp|preview-[\w-]+\.js)'",renderer):
+    if not (ROOT / 'assets' / resource).is_file():
+        issues.append('Missing preview asset '+resource)
+for locale in (ROOT, ROOT / 'zh'):
+    for route in ('index.html', 'publications/index.html'):
+        markup = (locale / route).read_text(encoding='utf-8')
+        if sorted(re.findall(r'data-preview="([^"]+)"', markup)) != sorted(previews):
+            issues.append(f'Inconsistent preview set in {locale.name}/{route}')
 for item in papers:
     folder = Path('publications') / item['id']
     add_route(folder / 'index.html')

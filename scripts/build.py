@@ -1,8 +1,10 @@
 """Render the site from the JSON files in content/. Requires Python 3.9+."""
 import json
+from hashlib import sha256
 import re
 from html import escape
 from pathlib import Path
+from previews import export_previews
 from flood import render_flood
 from greenspace import render_green
 from stories import story_view
@@ -20,6 +22,8 @@ def link(url, label, cls=''):
     return f'<a class="{e(cls)}" href="{e(url)}">{e(label)}</a>'
 
 profile = read(CONTENT / 'profile.json')
+preview_names = read(CONTENT / 'previews.json')
+export_previews(ROOT)
 topics = {t['id']: t for t in read(CONTENT / 'topics.json')}
 papers = sorted((read(p) for p in (CONTENT / 'papers').glob('*.json')), key=lambda p: (-p['year'], p.get('rank', 99), p['title']))
 by_id = {p['id']: p for p in papers}
@@ -105,8 +109,11 @@ def page(path,title,current,body,description='',meta=''):
  if 'data-special=' in body:scripts.append('special')
  if CN and 'data-widgets' in body:scripts.append('translate')
  if 'data-focus=' in body:scripts.append('insights')
+ shelf='data-preview=' in body or 'id="home-works"' in body
+ if shelf:scripts.append('previews')
  scripts.append('settings')
- style=['site']+(['stories'] if 'data-story=' in body else [])+['design','research','studies']
+ style=['site']+(['stories'] if 'data-story=' in body else [])+['design','research','studies']+(['showcase'] if shelf else [])
+ if current=='CV':style.append('cv')
  links=''.join(f'<link rel="stylesheet" href="{base}assets/{n}.css">' for n in style)
  js=''.join(f'<script defer src="{base}assets/{n}.js"></script>' for n in scripts)
  menus=''.join('<a href="'+prefix+dst+'"'+(' aria-current="page"' if name==current else '')+'>'+T(name,navlabels[name])+'</a>' for name,dst in nav.items())
@@ -144,8 +151,18 @@ def intro():
  if portrait and (ROOT/portrait).is_file():
   image=f'<img class="headshot" src="{assets("")+portrait}" alt="{e(T(profile["name"],profile["nativeName"]))}" width="640" height="640" fetchpriority="high">'
  else:image=f'<img class="river" width="1230" height="410" src="{assets("")}assets/covers/wuhan.webp" alt="{T("Illustration of Wuhan along the Yangtze","武汉江岸线描")}">'
+ full_bio=e(val(profile,'bio'))
+ intro_line=e(val(profile,'introLine',''))
+ if intro_line and full_bio.startswith(intro_line):
+  full_bio=full_bio[len(intro_line):].strip()
+  for term in ('fine-grained building attributes','建筑属性信息','GeoAI'):
+   full_bio=full_bio.replace(term,'<strong>'+term+'</strong>')
+  school=profile.get("schoolLogos",{}).get(profile["institution"])
+  seal=f'<img src="{assets("")+school["file"]}" width="22" height="22" alt="">' if school else ''
+  identity=f'<p class="affiliation">{seal}{e(val(profile,"role"))} <span>·</span> {e(val(profile,"institution"))}</p>'
+ else:identity=''
  return f'''<section class="welcome" id="about"><div class="bio"><div class="signature"><h1>{T(profile["name"],profile["nativeName"])}</h1><span>{T(profile["nativeName"],profile["name"])}</span>{copybtn('Hanyu Yin 尹瀚玙',T("Copy name","复制姓名"))}</div>
- <p class="bio-copy">{e(val(profile,'bio'))}</p>{contact()}</div><div class="portrait-art">{image}</div></section>'''
+ {identity}<p class="bio-copy">{full_bio}</p>{contact()}</div><div class="portrait-art">{image}</div></section>'''
 def heading(text,url='',cta=''):
  return '<div class="group-title"><h2>'+text+'</h2>'+ (f'<a href="{url}">{cta}{icon("arrow")}</a>' if url else '')+'</div>'
 def cover(p,prefix,cls='thumb',eager=False):
@@ -159,6 +176,24 @@ def credit(p):
  if c.get('kind')=='scene':
   return T('Cover image','封面配图')+' · '+link(c['source'],c['author'])+' · '+link(c['licenseUrl'],c['license'])+T(' · cropped for display',' · 按版面裁切')
  return link(c['source'],T('Cover adapted from Fig. ','封面节选自图 ')+c['figure'])+' · '+e((p.get('media') or [{}])[0].get('credit',p['venue']))
+def preview(p,prefix,url,eager=False):
+ thumb=cover(p,prefix,'thumb',eager)
+ still=f'<a href="{url}" class="cover-link" tabindex="-1" aria-hidden="true">{thumb}</a>'
+ if p['id'] not in preview_names:return still
+ caption=e(T(*preview_names[p['id']]))
+ label=e(T('Preview','预览')+' · '+val(p,'shortTitle',p['title']))
+ return f'''<div class="paper-reel" data-preview="{p['id']}" data-caption="{caption}">
+ {still}<div class="film" aria-hidden="true"></div>
+ <button type="button" class="play-cover" aria-label="{label}" aria-description="{e(val(p,'teaser',val(p,'finding','')))}" hidden><span class="play-caption"><span class="play-mark" aria-hidden="true"></span><span class="play-word">{T('Preview','预览')}</span></span></button>
+ <button type="button" class="end-cover" aria-label="{T('Close preview','关闭预览')}" hidden>×</button>
+ <span class="sequence-label" aria-hidden="true">{caption}</span><span class="elapsed" aria-hidden="true"></span></div>'''
+
+def layout_picker():
+ return f'''<div class="layout-choice" role="group" aria-label="{T('Publication layout','论文布局')}">
+ <button type="button" data-layout="list" aria-pressed="true" title="{T('List','列表')}" aria-label="{T('List','列表')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2m4 0h10M4 12h2m4 0h10M4 19h2m4 0h10"/></svg></button>
+ <button type="button" data-layout="grid" aria-pressed="false" title="{T('Grid','网格')}" aria-label="{T('Grid','网格')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></button>
+ </div>'''
+
 def home_library():
  buttons='<button type="button" data-scope="all" aria-pressed="true">'+T('All','全部')+'</button>'+''.join(f'<button type="button" data-scope="{k}" aria-pressed="false">{e(topic(t))}</button>' for k,t in topics.items())
  rows=[]
@@ -168,11 +203,11 @@ def home_library():
   more=link(url+'#explore',val(p,'exploreLabel',T('Explore','探索'))+' →','explore-link') if interactive(p) else link(url,T('Read study','阅读研究')+' →','explore-link')
   original=link(external(p),T('Paper','原文')) if external(p) else ''
   rows.append(f'''<article class="home-paper" data-categories="{' '.join(p['topics'])}">
-  <a href="{url}" tabindex="-1" aria-hidden="true" class="cover-link">{cover(p,'','thumb',len(rows)<2)}</a>
-  <div><div class="pub-meta">{facts(p)}</div><h3>{link(url,title)}</h3><p class="authors">{authors(p)}</p>
+  {preview(p,"",url,len(rows)<2)}
+  <div class="paper-copy"><div class="pub-meta">{facts(p)}</div><h3><a href="{url}" title="{e(p['title'])}"><span class="formal-title">{e(title)}</span><span class="brief-title">{e(val(p,'shortTitle',title))}</span></a></h3><p class="authors">{authors(p)}</p>
   <p class="question-line">{e(val(p,'question',''))}</p>
   <div class="row-links">{more}{original}{reslinks(p)}{link(url+'#cite',T('Cite','引用'))}</div></div></article>''')
- return f'''<div id="home-works"><div class="scope" role="group" aria-label="{T('Filter by research interest','按研究方向筛选')}">{buttons}<span aria-live="polite" id="shown">{len(papers)} {T('works','项成果')}</span></div>{''.join(rows)}</div>'''
+ return f'''<div id="home-works" data-display="list"><div class="shelf-bar"><div class="scope" role="group" aria-label="{T('Filter by research interest','按研究方向筛选')}">{buttons}</div><span aria-live="polite" id="shown">{len(papers)} {T('works','项成果')}</span>{layout_picker()}</div><div class="papers-body">{''.join(rows)}</div></div>'''
 def interests():
  items=[]
  for t in topics.values():
@@ -196,9 +231,6 @@ def home():
  body=intro()
  body+='<section class="group" id="interests">'+heading(T('Research interests','研究方向'),nav['Research'],T('Explore research','浏览研究'))+interests()+'</section>'
  body+='<section class="group" id="publications">'+heading(T('Publications','论文'),nav['Publications'],T('Search publications','检索论文'))+home_library()+'</section>'
- news=sorted((p for p in papers if p.get('news')),key=lambda p:p['news']['date'],reverse=True)[:4]
- if news:
-  body+='<section class="group">'+heading(T('News & updates','学术动态'))+''.join(f'<div class="degree"><time>{T(p["news"]["label"],p["news"]["date"][:7])}</time>{link(paper_url(p,""),val(p["news"],"text"))}</div>' for p in news)+'</section>'
  body+='<section class="group">'+heading(T('Education','教育经历'),nav['CV'],T('Full CV','个人简历'))+education()+'</section><section class="group">'+heading(T('Contact','联系我'))+contact()+'</section>'
  page('index.html',T('Urban research','城市研究'),'Home',body)
 def paper_rows(items,prefix):
@@ -211,7 +243,7 @@ def paper_rows(items,prefix):
   original=link(external(p),T('Paper','原文')) if external(p) else ''
   zhline=f'<p class="reading-title">{e(val(p,"shortTitle"))}</p>' if CN and p.get('shortTitleZh') else ''
   rows.append(f'''<article class="catalogue-row" data-paper data-first="{int(first(p))}" data-year="{p['year']}" data-type="{e(p['type'])}" data-topics="{' '.join(p['topics'])}" data-search="{e(search)}">
-  <a href="{url}" class="cover-link" tabindex="-1" aria-hidden="true">{cover(p,prefix)}</a><div><div class="pub-meta">{facts(p)}{('<span class="priority">'+T('First author','第一作者')+'</span>') if first(p) else ''}</div>{zhline}
+  {preview(p,prefix,url)}<div><div class="pub-meta">{facts(p)}{('<span class="priority">'+T('First author','第一作者')+'</span>') if first(p) else ''}</div>{zhline}
   <h3>{link(url,p['title'])}</h3><p class="authors">{authors(p)}</p><p class="leadline">{e(val(p,'teaser',val(p,'lead',val(p,'finding'))))}</p>
   <div class="row-links">{explore}{original}{reslinks(p)}{link(url+'#cite',T('Cite','引用'))}</div></div></article>''')
  return '<div class="catalogue">'+''.join(rows)+'</div>'
@@ -356,13 +388,22 @@ def resources_page():
    </div></section><div class="photo-source">{credit(p)}</div>'''
  page(nav['Resources'],T('Resources','研究资源'),'Resources',body)
 def cv():
- body='<div class="cv-head">'+head(T('Curriculum vitae','个人简历'),'Hanyu Yin · 尹瀚玙',val(profile,'bio'))+f'<button class="action primary" id="print-cv">{T("Print / Save PDF","打印或保存 PDF")}</button></div>'
+ body='<div class="cv-head">'+head(T('Curriculum vitae','个人简历'),'Hanyu Yin · 尹瀚玙',val(profile,'bio'))+'<!--cv-actions--></div>'
  body+=contact('../',include_cv=False)+heading(T('Education','教育经历'))+education('../')
  body+=heading(T('Research interests','研究方向'))+'<p>'+' · '.join(topic(t) for t in topics.values())+'</p>'
  body+=heading(T('Publications','论文'),"../publications/index.html",T('All publications','全部论文'))
  for p in papers:
   body+=f'<div class="cv-paper"><p>{authors(p)} ({p["year"]}). {link(paper_url(p,"../"),p["title"])}. <em>{e(p["venue"])}</em>.</p></div>'
- page(nav['CV'],T('Curriculum vitae','个人简历'),'CV',body)
+ lang=T('en','zh')
+ version=sha256(body.encode('utf-8')).hexdigest()[:16]
+ manifest=CONTENT/'cv-version.json'
+ pdf=f'assets/cv/Hanyu-Yin-{lang}.pdf'
+ download=''
+ if (ROOT/pdf).is_file() and manifest.exists() and read(manifest).get(lang)==version:
+  download=f'<a class="action primary" href="{assets("../")+pdf}" download>{T("Download PDF","下载 PDF")}</a>'
+ action=T('Print','打印') if download else T('Print / Save PDF','打印或保存 PDF')
+ controls=f'<div class="cv-actions" data-cv-version="{version}">{download}<button class="action" id="print-cv">{action}</button></div>'
+ page(nav['CV'],T('Curriculum vitae','个人简历'),'CV',body.replace('<!--cv-actions-->',controls))
 for CN in (False,True):
  home()
  research()

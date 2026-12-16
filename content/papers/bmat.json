@@ -79,12 +79,6 @@
       "data": "bmat-materials.json"
     }
   ],
-  "news": {
-    "date": "2026-11-10",
-    "label": "Nov 2026",
-    "text": "BMAT is published in Earth System Science Data, with open building material records for 73 cities.",
-    "textZh": "BMAT 论文正式发表于 Earth System Science Data，开放全球 73 城建筑材料数据。"
-  },
   "question": "How do façade materials vary across cities and over time?",
   "shortTitle": "BMAT: Mapping façade materials worldwide",
   "lead": "BMAT links street views to 22.09 million buildings in 73 cities. Repeated views let us trace the dominant façade material at a single address over time.",

@@ -1,0 +1,16 @@
+{
+  "bmat":["New York · façade materials","纽约 · 立面材料"],
+  "flood-lives":["Floods · public sentiment","洪灾 · 评论情绪"],
+  "pearl-ecology":["Land allocation scenario","珠三角 · 用地情景"],
+  "flood-resilience":["Beijing · local SHAP","北京 · 空间 SHAP"],
+  "street-vision":["Street analysis · illustration","街景分析 · 方法示意"],
+  "urban-sensing":["Human-centred sensing","以人为中心的感知"],
+  "campus-greenways":["Green view · model fit","绿视率 · 拟合曲线"],
+  "aed-access":["Wuhan · AED coverage","武汉 · AED 覆盖"],
+  "land-use":["3D model · satellite views","三维模型 · 遥感"],
+  "city-networks":["Hangzhou · cooperation","杭州 · 协作网络"],
+  "delta-sustainability":["Comparing 17 SDGs","17 项目标对照"],
+  "green-heart":["Visible greenery · mortality","可见绿地 · 死亡优势比"],
+  "infarction":["Wuhan · treatment costs","武汉 · 治疗费用"],
+  "wuhan-health":["Wuhan · historical study","武汉 · 历史研究"]
+}

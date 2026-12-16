@@ -15,7 +15,8 @@
 | 研究方向 | `content/topics.json` |
 | 一篇成果的全部信息 | `content/papers/对应标识.json` |
 | 论文顺序 | 主页、论文库和简历按年份倒序显示全部成果。同年可用 `rank` 控制先后，数字越小越靠前。 |
-| 首页动态 | 在对应论文添加 `news`，参考 BMAT 的写法 |
+| 论文封面预览 | 在 `content/previews.json` 中写双语图注，在 `assets/previews.js` 添加对应演示 |
+| 双语简历 PDF | 本机安装 Chrome 或 Edge 后运行 `python scripts/export_cv.py`，生成可下载的两份简历及版本记录 |
 | 论文图片、视频、GIF | 媒体放到 `assets/` 下，在论文的 `media` 列表中引用 |
 | 论文、代码、数据集、模型链接 | 论文 DOI 及 `resources` 列表 |
 | 首页右侧个人肖像 | 将照片保存为 `assets/portrait.jpg`，或在 `content/profile.json` 中修改 `portrait` 路径，然后重新生成。有照片时自动替换武汉线描。 |
@@ -64,9 +65,15 @@
 
 ## 首页与论文交互
 
-首页从一句个人介绍进入三个研究方向，再进入按年份排序的论文列表。点击方向进入专题页，也可留在首页，用论文标题下方的筛选项切换方向。点封面或论文标题阅读研究概览，点探索链接可直达 `#explore`。论文列表后是动态、教育和联系方式。
+首页依次展示简介、三个研究方向、论文、教育经历和联系入口。点方向可以进入专题页，也可以留在首页按方向筛选论文。列表展示完整书目信息，网格突出图片和短标题。切换语言时保留布局和筛选。简介开头的 `introLine` 和 `introLineZh` 应与对应的完整简介首句一致，首页会把首句单独排成带校徽的身份信息。
 
-添加普通论文时，复制现有 JSON 后移除不适用的 `story`、`blocks`、`exploreLabel`、`exploreLabelZh`、`news`、`originals`、`publicResource` 和 `related`。想给新论文加交互时，`story` 指定主交互，`blocks` 指定辅助图表。以下示例取自三维环境变化研究。
+首页、论文库和各方向的专题页共用封面预览。静止时显示封面照片或 BMAT 论文图。鼠标在图上停留约 0.22 秒开始播放，移开或滚动后恢复封面。也可点按封面或用键盘播放、暂停和重播，按 Esc 退出。开启减少动态效果时只响应点按或键盘操作。点标题打开研究详情，点探索链接直达 `#explore`。
+
+新增成果可以只提供封面，默认点击后打开详情页。要添加预览，在 `content/previews.json` 登记论文标识及英中图注，在 `assets/previews.js` 的 `draw` 内添加同名绘制函数。图片按实际需要加入 `sources`。预览使用本地资源，图表和地图数据由 `scripts/previews.py` 从详情页相同的数据文件生成。街道视觉、城市感知预览为方法示意。
+
+简历页面在每次构建时更新。修改简历信息后，运行 `python scripts/export_cv.py`，再一起提交 `assets/cv/`、`content/cv-version.json` 和重新生成的页面。脚本会把论文链接指向已发布的网站，迁移域名时请更新脚本中的 `PUBLIC`。若暂时没有生成新版 PDF，网站自动隐藏旧下载入口，仍可用打印按钮保存当前简历。
+
+添加普通论文时，复制现有 JSON 后移除不适用的 `story`、`blocks`、`exploreLabel`、`exploreLabelZh`、`originals`、`publicResource` 和 `related`。想给新论文加交互时，`story` 指定主交互，`blocks` 指定辅助图表。以下示例取自三维环境变化研究。
 
 ```json
 {

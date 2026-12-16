@@ -1,0 +1,76 @@
+{
+  "name": "Hanyu Yin",
+  "portrait": "assets/portrait.jpg",
+  "nativeName": "尹瀚玙",
+  "role": "PhD student",
+  "school": "School of Earth and Space Sciences",
+  "institution": "Peking University",
+  "bio": "Hanyu Yin is a PhD student at Peking University. His research interests lie at the intersection of the built environment, urban sustainability, and public health. His work focuses on extracting fine-grained building attributes from street view imagery using GeoAI and applying them to a range of urban and environmental studies.",
+  "links": {
+    "Google Scholar": "https://scholar.google.com.hk/citations?user=PBtgluYAAAAJ&hl=en",
+    "ResearchGate": "https://www.researchgate.net/profile/Hanyu-Yin-2",
+    "GitHub": "https://github.com/yhyJoy"
+  },
+  "schoolLogos": {
+    "Peking University": {
+      "file": "assets/schools/pku.png",
+      "source": "https://www.pku.edu.cn/pku_logo_red.png",
+      "identity": "https://www.pku.edu.cn/IdentificationSystem.html"
+    },
+    "Wuhan University": {
+      "file": "assets/schools/whu.png",
+      "source": "https://github.com/whutug/whu-thesis/blob/main/logo/whu-logo.png",
+      "identity": "https://www.whu.edu.cn/xxgk/wdbs.htm"
+    },
+    "China University of Geosciences (Wuhan)": {
+      "file": "assets/schools/cug.png",
+      "source": "https://www.cug.edu.cn/favicon.ico",
+      "identity": "https://vis.cug.edu.cn/jcbf/xhgf.htm"
+    }
+  },
+  "education": [
+    [
+      "Current",
+      "PhD student",
+      "Peking University",
+      "School of Earth and Space Sciences"
+    ],
+    [
+      "2021–2024",
+      "Master’s degree",
+      "Wuhan University",
+      "School of Remote Sensing and Information Engineering"
+    ],
+    [
+      "2017–2021",
+      "Bachelor’s degree",
+      "China University of Geosciences (Wuhan)",
+      "School of Geography and Information Engineering"
+    ]
+  ],
+  "email": "hanyu_yin@stu.pku.edu.cn",
+  "bioZh": "尹瀚玙，北京大学博士研究生。研究兴趣涵盖建成环境、城市可持续发展与公共卫生的交叉领域，重点利用地理空间人工智能（GeoAI）从街景影像中提取精细化的建筑属性信息，并将其应用于城市与环境研究。",
+  "roleZh": "博士研究生",
+  "institutionZh": "北京大学",
+  "schoolZh": "地球与空间科学学院",
+  "educationZh": [
+    [
+      "在读",
+      "博士研究生",
+      "北京大学",
+      "地球与空间科学学院"
+    ],
+    [
+      "2021–2024",
+      "硕士",
+      "武汉大学",
+      "遥感信息工程学院"
+    ],
+    [
+      "2017–2021",
+      "本科",
+      "中国地质大学（武汉）",
+      "地理与信息工程学院"
+    ]
+  ]
+}

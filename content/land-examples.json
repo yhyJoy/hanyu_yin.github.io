@@ -1,0 +1,173 @@
+{
+  "source": "https://doi.org/10.1016/j.scs.2024.105447",
+  "cases": [
+    {
+      "signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "title": "All three declined",
+      "titleZh": "三项指标均下降",
+      "note": "All three urban regions contained many such grid cells. Lower emissions coincided with cooler surfaces and lower particulate concentrations.",
+      "noteZh": "三大城市群中都能看到大量此类网格。碳排放下降的同时，地表降温，细颗粒物浓度也降低。",
+      "city": "Yancheng",
+      "cityZh": "盐城",
+      "site": "Field consolidation",
+      "siteZh": "农田整治",
+      "observations": "Several small fields became one larger plot. In this grid cell, carbon emissions, surface temperature and fine particle concentrations all fell.",
+      "observationsZh": "早期影像中，田埂将农田分成许多小块。后期多块农田合并，所在网格的碳排放、地表温度和 PM₂.₅ 浓度都下降了。",
+      "images": [
+        "land-1-0.webp",
+        "land-1-1.webp"
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "title": "Warming despite cleaner air",
+      "titleZh": "地表升温，碳排放和颗粒物浓度下降",
+      "note": "Temperature rose while the other two indicators fell. Compare with type 1 to isolate the temperature dimension.",
+      "noteZh": "与类型 1 相比，只有温度轴改变了方向。即使碳排放与颗粒物浓度同时下降，地表仍可能升温。",
+      "city": "Tianjin",
+      "cityZh": "天津",
+      "site": "Industrial plant",
+      "siteZh": "工业厂房",
+      "observations": "Large, bright roofs appear in the later image. The surface grew warmer even as carbon emissions and PM₂.₅ concentrations fell.",
+      "observationsZh": "后期影像中出现了大面积亮色厂房屋顶。这个网格的碳排放和 PM₂.₅ 浓度都下降了，地表温度却有所上升。",
+      "images": [
+        "land-2-0.webp",
+        "land-2-1.webp"
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "title": "Carbon emissions alone rose",
+      "titleZh": "只有碳排放上升",
+      "note": "The surface cooled and PM₂.₅ fell, yet carbon emissions rose. The change in emissions separates this pattern from type 1.",
+      "noteZh": "地表降温，PM₂.₅ 浓度下降，但碳排放增加。只看地表和空气质量会遗漏新增的碳排放。",
+      "city": "Nantong",
+      "cityZh": "南通",
+      "site": "Airport construction",
+      "siteZh": "机场建设",
+      "observations": "The later image shows the airport taking shape. Carbon emissions rose while surface temperature and PM₂.₅ concentrations fell.",
+      "observationsZh": "后期影像中能辨认出机场设施。所在网格的碳排放上升，地表温度和 PM₂.₅ 浓度却都下降了。",
+      "images": [
+        "land-3-0.webp",
+        "land-3-1.webp"
+      ]
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "title": "More carbon and heat, less PM₂.₅",
+      "titleZh": "增排、升温，颗粒物浓度下降",
+      "note": "A grid cell can get warmer and emit more carbon even as its air becomes less polluted by fine particles. Compare type 6, where warming coincides with the opposite changes.",
+      "noteZh": "地表升温且碳排放增加，PM₂.₅ 浓度却降低。对照类型 6，同样是升温，另外两项指标的变化方向都相反。",
+      "city": "Foshan",
+      "cityZh": "佛山",
+      "site": "Logistics centre",
+      "siteZh": "物流中心",
+      "observations": "Warehouse roofs replaced part of the green space. Carbon emissions and temperature rose, while PM₂.₅ fell. Compare the railway station in the same city, type 6.",
+      "observationsZh": "物流仓库占用了部分绿地，所在网格升温、增排，PM₂.₅ 浓度下降。切换到类型 6，可以对照同样位于佛山的火车站。",
+      "images": [
+        "land-4-0.webp",
+        "land-4-1.webp"
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "title": "PM₂.₅ alone rose",
+      "titleZh": "只有颗粒物浓度上升",
+      "note": "This combination was common in the Yangtze and Pearl River deltas. The decline in carbon emissions did not coincide with a decline in PM₂.₅.",
+      "noteZh": "这一组合在长三角和珠三角较常见。地表降温、碳排放下降，但 PM₂.₅ 浓度上升。",
+      "city": "Jinhua",
+      "cityZh": "金华",
+      "site": "Light industry",
+      "siteZh": "轻工业厂房",
+      "observations": "A factory complex appears in the later image. Carbon emissions and surface temperature both fell, yet PM₂.₅ concentrations rose. Only the PM₂.₅ trend differs from type 1.",
+      "observationsZh": "后期影像中出现了成片的轻工业厂房。这个网格的碳排放和地表温度都下降了，PM₂.₅ 浓度却上升了。与类型 1 相比，只有颗粒物的变化方向不同。",
+      "images": [
+        "land-5-0.webp",
+        "land-5-1.webp"
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "title": "Less carbon, more heat and PM₂.₅",
+      "titleZh": "碳排放下降，地表升温且颗粒物浓度上升",
+      "note": "A fall in carbon emissions coincided with greater heat and fine particle concentrations. Type 4 also warmed, but the other two directions reverse.",
+      "noteZh": "仅以碳排放判断，会忽略热环境和颗粒物浓度的变化。与类型 4 相比，温度轴不变，另外两项指标的方向相反。",
+      "city": "Foshan",
+      "cityZh": "佛山",
+      "site": "Railway station",
+      "siteZh": "火车站",
+      "observations": "The railway station sits alongside a belt of greenery. This site and the logistics centre (type 4) both warmed, but their carbon and PM₂.₅ trends were opposite.",
+      "observationsZh": "新建的火车站旁仍有大片绿地。这里和佛山的物流中心（类型 4）都出现了升温，碳排放与 PM₂.₅ 浓度的变化方向却恰好相反。",
+      "images": [
+        "land-6-0.webp",
+        "land-6-1.webp"
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "title": "Cooling despite rising emissions",
+      "titleZh": "地表降温，碳排放和颗粒物浓度上升",
+      "note": "Lower surface temperature coincided with higher carbon emissions and PM₂.₅. Temperature is the only dimension that differs from type 8.",
+      "noteZh": "地表温度下降，但碳排放和颗粒物浓度双双上升。与类型 8 相比，只有温度轴改变方向。",
+      "city": "Tongling",
+      "cityZh": "铜陵",
+      "site": "Mining area",
+      "siteZh": "矿区开采",
+      "observations": "The later image shows an excavated area. The surface cooled, while both carbon emissions and fine particle concentrations rose.",
+      "observationsZh": "后期影像中能看到明显的开挖痕迹。这个网格的地表温度降低，但碳排放和 PM₂.₅ 浓度都上升了。",
+      "images": [
+        "land-7-0.webp",
+        "land-7-1.webp"
+      ]
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "title": "All three rose",
+      "titleZh": "三项指标均上升",
+      "note": "Heat, carbon emissions and PM₂.₅ all increased. This is the opposite corner from type 1. The model does not rank the size of these changes.",
+      "noteZh": "热环境、碳排放和细颗粒物浓度同时上升，对应类型 1 的对角。这里描述的是三个方向的一致性。",
+      "city": "Tongling",
+      "cityZh": "铜陵",
+      "site": "Sports centre",
+      "siteZh": "体育中心",
+      "observations": "A stadium and surrounding facilities replaced village plots and green space. All three indicators rose, the opposite of the fields in Yancheng (type 1).",
+      "observationsZh": "体育场和配套设施取代了原有的部分村庄与绿地。三项指标同步上升，与盐城农田（类型 1）的变化方向完全相反。",
+      "images": [
+        "land-8-0.webp",
+        "land-8-1.webp"
+      ]
+    }
+  ]
+}

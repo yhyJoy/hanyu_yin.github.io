@@ -1,0 +1,67 @@
+{
+  "source": "https://doi.org/10.1111/tgis.13223",
+  "table": 1,
+  "reference": "Section 3.3, Table 1. Coverage is the proportion of communities within each time threshold. Radius coverage has a different denominator.",
+  "scenarios": [
+    {
+      "model": "MCLP",
+      "sites": 100,
+      "hospitals": false,
+      "candidates": 2070,
+      "radius": 3,
+      "at4": 6.1,
+      "at15": 37.9,
+      "radiusCoverage": 83.1
+    },
+    {
+      "model": "MCLP",
+      "sites": 100,
+      "hospitals": true,
+      "candidates": 2070,
+      "radius": 3,
+      "at4": 10.7,
+      "at15": 42.2,
+      "radiusCoverage": 87.6
+    },
+    {
+      "model": "MCLP",
+      "sites": 400,
+      "hospitals": false,
+      "candidates": 4741,
+      "radius": 1,
+      "at4": 38.6,
+      "at15": 68.3,
+      "radiusCoverage": 80.7
+    },
+    {
+      "model": "MCLP",
+      "sites": 400,
+      "hospitals": true,
+      "candidates": 4741,
+      "radius": 1,
+      "at4": 42.3,
+      "at15": 71.0,
+      "radiusCoverage": 93.0
+    },
+    {
+      "model": "LSCP",
+      "sites": 207,
+      "hospitals": null,
+      "candidates": 2070,
+      "radius": 3,
+      "at4": 12.5,
+      "at15": 74,
+      "radiusCoverage": 100
+    },
+    {
+      "model": "LSCP",
+      "sites": 1015,
+      "hospitals": null,
+      "candidates": 4741,
+      "radius": 1,
+      "at4": 55.4,
+      "at15": 96.4,
+      "radiusCoverage": 100
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "land-use",
+  "title": "Exploring the relationship between land use change patterns and variation in environmental factors within urban agglomeration",
+  "authors": [
+    "Rui Xiao",
+    "Hanyu Yin",
+    "Ruoxin Liu",
+    "Zhonghao Zhang",
+    "Sukhbaatar Chinzorig",
+    "Kun Qin",
+    "Wenfang Tan",
+    "Yi Wan",
+    "Zhi Gao",
+    "Chen Xu",
+    "Lumeng Liu",
+    "Tao Jia"
+  ],
+  "year": 2024,
+  "venue": "Sustainable Cities and Society",
+  "doi": "10.1016/j.scs.2024.105447",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "sustainability",
+    "built"
+  ],
+  "summary": "We followed grid cells across Beijing–Tianjin–Hebei and the Yangtze and Pearl River deltas from 2000 to 2020. Each axis describes whether one environmental indicator rose or fell. We then mapped the eight combinations and used association rules to examine how they varied across urban development patterns.",
+  "summaryZh": "研究追踪 2000 至 2020 年三大城市群的网格变化，把碳排放、地表温度和 PM₂.₅ 浓度分别设为一条轴。每条轴按上升或下降划分，组合出八种模式，再用空间制图和关联规则比较这些模式在不同城市发展情境中的分布。",
+  "finding": "All three urban regions contained many cells in which emissions, temperature and PM₂.₅ fell together (type 1). In the Yangtze and Pearl River deltas, many cells also showed lower emissions and temperature alongside rising PM₂.₅ (type 5). The two patterns differ on just one axis.",
+  "findingZh": "京津冀、长三角和珠三角都出现了较多三项指标同步下降的网格（类型 1）。长三角和珠三角还常见碳排放下降、地表降温但 PM₂.₅ 浓度上升的组合（类型 5）。这两类模式只在颗粒物这一轴上不同。",
+  "methods": [
+    "Land-use change",
+    "Remote sensing",
+    "Association rules"
+  ],
+  "area": "Three Chinese urban agglomerations",
+  "media": [
+    {
+      "src": "assets/figures/land-use-3.webp",
+      "caption": "Figure 3. The three-dimensional classification. Carbon emissions, land surface temperature and PM₂.₅ can each rise or fall, forming eight types.",
+      "captionZh": "图 3　三维分类模型。碳排放、地表温度和 PM₂.₅ 浓度各有升降两个方向，共形成八种组合。",
+      "alt": "The three-dimensional classification. Carbon emissions, land surface temperature and PM₂.₅ can each rise or fall, forming eight types.",
+      "altZh": "三维分类模型。碳排放、地表温度和 PM₂.₅ 浓度各有升降两个方向，共形成八种组合。",
+      "credit": "Xiao et al., Sustainable Cities and Society (2024)."
+    },
+    {
+      "src": "assets/figures/land-use-10.webp",
+      "caption": "Figure 10. Each row pairs one type in the three-dimensional model with a site and two satellite images, before and after the change.",
+      "captionZh": "图 10　从类型 1 到类型 8，每一行依次给出一个案例的位置、变化前和变化后的遥感影像。",
+      "alt": "Eight sites with their locations and two observations per site.",
+      "altZh": "八个案例的位置及变化前后的遥感影像。",
+      "credit": "Xiao et al., Sustainable Cities and Society (2024)."
+    },
+    {
+      "src": "assets/figures/land-use-8.webp",
+      "caption": "Figure 8. Where the eight environmental change types occur in the Beijing–Tianjin–Hebei region and the Yangtze and Pearl River deltas.",
+      "captionZh": "图 8　八类环境变化组合在京津冀、长三角与珠三角的空间分布。",
+      "alt": "Where the eight environmental change types occur in the Beijing–Tianjin–Hebei region and the Yangtze and Pearl River deltas.",
+      "altZh": "八类环境变化组合在京津冀、长三角与珠三角的空间分布。",
+      "credit": "Xiao et al., Sustainable Cities and Society (2024)."
+    }
+  ],
+  "question": "If a city cools and emits less carbon, is its air cleaner?",
+  "shortTitle": "Eight patterns of carbon, heat and air quality",
+  "lead": "At a factory site in Jinhua, carbon emissions and surface temperature fell, but PM₂.₅ rose. The three-dimensional model links eight combinations of environmental change to eight locations seen from above.",
+  "related": "pearl-ecology",
+  "exploreLabel": "Explore the model and satellite images",
+  "story": {
+    "kind": "land",
+    "data": "land-examples.json"
+  },
+  "shortTitleZh": "碳排放、地表温度与细颗粒物的三维变化模型",
+  "questionZh": "降温又减排，空气就一定更干净吗？",
+  "leadZh": "在金华的一处轻工业厂区，碳排放和地表温度都下降了，PM₂.₅ 浓度却上升了。沿着三维模型的八个角点，可以从遥感影像中看到八类变化对应的真实场景。",
+  "areaZh": "中国三大城市群",
+  "exploreLabelZh": "探索三维模型与遥感影像",
+  "cover": {
+    "kind": "scene",
+    "src": "assets/covers/land-use-scene.webp",
+    "alt": "The Pearl River Delta from space in 2014.",
+    "altZh": "2014 年从太空俯瞰珠江三角洲",
+    "author": "NASA Earth Observatory · Adam Voiland",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_NASA_Earth_Observatory_image_of_Pearl_River_Delta.jpg",
+    "license": "Public domain (US)",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:2014_NASA_Earth_Observatory_image_of_Pearl_River_Delta.jpg#Licensing"
+  },
+  "context": "The three-dimensional classification makes trade-offs visible. Two places can cool and reduce carbon emissions at the same time, yet move in opposite directions on air quality. The eight types capture direction, leaving magnitude and cause for separate analysis.",
+  "contextZh": "三维分类可以识别单项指标掩盖的环境权衡。两个地方即使都在降温、减排，空气质量仍可能向相反方向变化。八类模式表达变化方向，具体幅度与成因需要另行分析。",
+  "teaser": "At a factory site in Jinhua, carbon emissions and surface temperature fell, but PM₂.₅ rose. The three-dimensional model links eight combinations of environmental change to eight locations seen from above.",
+  "teaserZh": "在金华的一处轻工业厂区，碳排放和地表温度都下降了，PM₂.₅ 浓度却上升了。沿着三维模型的八个角点，可以从遥感影像中看到八类变化对应的真实场景。"
+}

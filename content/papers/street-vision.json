@@ -1,0 +1,67 @@
+{
+  "id": "street-vision",
+  "title": "Paradigm Shift of Street Visual Intelligence in Urban Planning",
+  "authors": [
+    "Hanyu Yin",
+    "Yumei Sun",
+    "Lun Wu",
+    "Fan Zhang"
+  ],
+  "year": 2025,
+  "venue": "Shanghai Urban Planning Review",
+  "doi": "10.11982/j.supr.20250204",
+  "type": "Review article",
+  "status": "Published",
+  "topics": [
+    "built"
+  ],
+  "summary": "The review follows five approaches to reading streets, from manual audits and engineered features to deep learning, self-supervision and vision–language models. It compares the data each approach needs, what it measures and how planners can use the results.",
+  "summaryZh": "文章沿着人工审计、特征工程、深度学习、自监督学习和视觉语言模型五个阶段，比较每一代方法需要什么数据、能从街景中提取什么信息，以及能回答哪些规划问题。",
+  "finding": "Hand audits provided rich local detail but were hard to scale. Feature engineering automated part of the work, and deep learning extracted more complex street elements while still relying heavily on labelled examples. Self-supervision reduced that dependence. Vision–language models extended the questions to relationships and context.",
+  "findingZh": "人工审计擅长记录细节，却难以大规模推广。特征工程实现了部分自动化，深度学习能识别更复杂的街道要素，但依赖高质量标注。自监督学习降低了这种依赖，视觉语言模型又把问题扩展到空间关系和情境推理。",
+  "methods": [
+    "Street-view imagery",
+    "Computer vision",
+    "Literature review"
+  ],
+  "area": "Urban streets",
+  "titleZh": "街道视觉智能在城市规划领域的分析范式转型",
+  "media": [
+    {
+      "src": "assets/figures/street-vision-1.webp",
+      "caption": "Figure 1. The evolution of street visual analysis in urban planning.",
+      "alt": "Timeline from manual streetscape audits through machine learning to AI-based visual analysis.",
+      "credit": "Yin et al., Shanghai Urban Planning Review (2025).",
+      "captionZh": "图 1　街道视觉分析范式的演变。",
+      "altZh": "图 1　街道视觉分析范式的演变。"
+    }
+  ],
+  "question": "What can five generations of methods tell us about a street?",
+  "shortTitle": "Five ways to read a street",
+  "lead": "The shift from manual street surveys to computer vision changed both how many streets planners could study and which questions they could ask.",
+  "related": "urban-sensing",
+  "shortTitleZh": "街道视觉智能的分析范式转型",
+  "questionZh": "同一张街景，五代方法能看到什么？",
+  "leadZh": "从人工审计到视觉语言模型，街道研究开始从记录物体，走向理解空间关系和人的体验。",
+  "areaZh": "城市街道",
+  "exploreLabelZh": "探索五代方法",
+  "teaser": "The shift from manual street surveys to computer vision changed both how many streets planners could study and which questions they could ask.",
+  "teaserZh": "从人工审计到视觉语言模型，街道研究开始从记录物体，走向理解空间关系和人的体验。",
+  "story": {
+    "kind": "vision",
+    "data": "vision-stages.json"
+  },
+  "exploreLabel": "Compare five methods",
+  "cover": {
+    "src": "assets/covers/street-vision.webp",
+    "altZh": "上海四川南路的骑行者、护栏和街道标识",
+    "kind": "scene",
+    "alt": "Cyclists and scooters on Sichuan Road in Shanghai.",
+    "author": "Tim Adams",
+    "source": "https://commons.wikimedia.org/wiki/File:Bicycle_and_scooter_commuters_in_Shanghai_China.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "context": "The review calls for better coverage of missing times and places and for linking street views with remote sensing, sensors and building footprints. A planning question then determines which visual measures are relevant and what evidence is still missing.",
+  "contextZh": "综述提出补齐不同时间与地点的影像缺口，并把街景与遥感、传感器和建筑轮廓等信息结合。街道规划还需要根据具体问题选择视觉指标，用实际使用情况检验对居民体验的推断。"
+}

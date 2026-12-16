@@ -1,0 +1,89 @@
+{
+  "id": "delta-sustainability",
+  "title": "Analyzing “economy-society-environment” sustainability from the perspective of urban spatial structure: A case study of the Yangtze River delta urban agglomeration",
+  "authors": [
+    "Hanyu Yin",
+    "Rui Xiao",
+    "Xufeng Fei",
+    "Zhonghao Zhang",
+    "Zhi Gao",
+    "Yi Wan",
+    "Wenfang Tan",
+    "Xucheng Jiang",
+    "Wei Cao",
+    "Yuxiang Guo"
+  ],
+  "year": 2023,
+  "venue": "Sustainable Cities and Society",
+  "doi": "10.1016/j.scs.2023.104691",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "sustainability",
+    "built"
+  ],
+  "summary": "We scored 27 Yangtze River Delta cities on 17 Sustainable Development Goals using 49 indicators. We then examined how land use, urban functions, intercity flows and geography related to economic, social and environmental performance using random forests and SHAP.",
+  "summaryZh": "我们用 49 项指标衡量长三角 27 座城市在 17 项可持续发展目标上的表现，再结合随机森林与 SHAP，分析土地利用、城市功能、城际联系和区位条件与经济、社会、环境三方面表现的关系。",
+  "finding": "The coastal east performed best economically and had a more even balance across the three dimensions than the west. Environmental performance was strongest in the forested southwest, while Shanghai, Nanjing, Hangzhou and Hefei stood out on social indicators. Industrial cities in the north often scored higher on the economy than on the environment.",
+  "findingZh": "长三角东部沿海的经济表现更突出，经济、社会与环境三方面也比西部协调。西南林区的优势集中在环境维度，上海、南京、杭州、合肥在社会维度表现较好。北部工业地区则往往经济得分高于环境得分。",
+  "methods": [
+    "SDG indicators",
+    "Random forests",
+    "SHAP"
+  ],
+  "area": "Yangtze River Delta",
+  "media": [
+    {
+      "src": "assets/figures/sdg-6.webp",
+      "caption": "Figure 6. The ternary plot locates cities by the relative weight of economic, social and environmental performance. The maps show the regional pattern.",
+      "captionZh": "图 6　三元图对照城市经济、社会、环境三方面的相对表现，下方地图展示不同类型的空间分布。",
+      "alt": "The ternary plot locates cities by the relative weight of economic, social and environmental performance. The maps show the regional pattern.",
+      "altZh": "三元图对照城市经济、社会、环境三方面的相对表现，下方地图展示不同类型的空间分布。",
+      "credit": "Yin et al., Sustainable Cities and Society (2023)."
+    },
+    {
+      "src": "assets/figures/sdg-7.webp",
+      "caption": "Figure 7. Rankings of urban spatial factors for individual Sustainable Development Goals. Read across a row to compare factors for one goal.",
+      "captionZh": "图 7　城市空间因素对各项可持续发展目标的重要性排名。沿同一行可以对照影响同一目标的各类因素。",
+      "alt": "Rankings of urban spatial factors for individual Sustainable Development Goals. Read across a row to compare factors for one goal.",
+      "altZh": "城市空间因素对各项可持续发展目标的重要性排名。沿同一行可以对照影响同一目标的各类因素。",
+      "credit": "Yin et al., Sustainable Cities and Society (2023)."
+    },
+    {
+      "src": "assets/figures/delta-sustainability-3.webp",
+      "caption": "Figure 3. Sustainable development scores for 27 cities across 17 goals.",
+      "alt": "A matrix of colored bars compares 17 sustainable development goals across 27 cities.",
+      "credit": "Yin et al., Sustainable Cities and Society (2023).",
+      "captionZh": "图 3　27 座城市在 17 项可持续发展目标上的得分。",
+      "altZh": "图 3　27 座城市在 17 项可持续发展目标上的得分。"
+    }
+  ],
+  "question": "How can two cities score almost the same and still differ?",
+  "shortTitle": "Beyond a single sustainability score",
+  "lead": "Nanjing and Hangzhou scored 85.9 and 85.8 overall. For climate action, their scores fell two bands apart, the widest separation across the 17 goals.",
+  "related": "city-networks",
+  "exploreLabel": "Compare city scores",
+  "blocks": [
+    {
+      "type": "delta-goals",
+      "data": "delta-goals.json"
+    }
+  ],
+  "shortTitleZh": "长三角城市可持续发展比较",
+  "questionZh": "两座城市总分几乎一样，差距在哪里？",
+  "leadZh": "南京与杭州的可持续发展总分分别为 85.9 和 85.8，但气候行动指标相差两档。",
+  "areaZh": "长三角城市群",
+  "exploreLabelZh": "比较 17 项目标",
+  "cover": {
+    "kind": "scene",
+    "src": "assets/covers/delta-sustainability-scene.webp",
+    "alt": "Aerial view of Jinsha Lake and surrounding neighbourhoods in Hangzhou.",
+    "altZh": "杭州金沙湖与周边城区的航拍景象",
+    "author": "Nat4Eben",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Jinsha_Lake_20250914.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "context": "Cities with similar totals can face different priorities. The study points to transport links and intercity cooperation for economic performance, a more even distribution of education and healthcare for social well-being, and green space protection and limits on sprawl for environmental performance.",
+  "contextZh": "相近的总分可以对应不同的政策重点。论文建议从交通联系与城际合作改善经济表现，通过均衡教育、医疗和公共服务资源提升社会福祉，并把绿地保护与限制无序扩张纳入环境目标。"
+}

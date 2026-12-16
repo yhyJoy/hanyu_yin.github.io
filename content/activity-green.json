@@ -1,0 +1,132 @@
+{
+  "source": "https://doi.org/10.1002/pan3.70142",
+  "tables": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "reference": 0.19,
+  "activities": [
+    {
+      "name": "Walking",
+      "zh": "步行",
+      "quadratic": [
+        17.857,
+        -32.526
+      ],
+      "significant": true,
+      "linear": [
+        [
+          22.394,
+          10.777,
+          1
+        ],
+        [
+          4.838,
+          2.375,
+          1
+        ],
+        [
+          0.016,
+          0.116,
+          0
+        ],
+        [
+          5.613,
+          2.586,
+          1
+        ],
+        [
+          2.189,
+          10.787,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Jogging",
+      "zh": "慢跑",
+      "quadratic": [
+        26.051,
+        -45.156
+      ],
+      "significant": true,
+      "linear": [
+        [
+          40.424,
+          11.53,
+          3
+        ],
+        [
+          7.898,
+          2.578,
+          2
+        ],
+        [
+          0.089,
+          0.128,
+          0
+        ],
+        [
+          8.542,
+          2.733,
+          2
+        ],
+        [
+          10.961,
+          12.377,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Cycling",
+      "zh": "骑行",
+      "quadratic": [
+        12.892,
+        -7.861
+      ],
+      "significant": false,
+      "linear": [
+        [
+          6.568,
+          17.84,
+          0
+        ],
+        [
+          9.698,
+          4.772,
+          1
+        ],
+        [
+          0.369,
+          0.16,
+          1
+        ],
+        [
+          9.039,
+          4.973,
+          0
+        ],
+        [
+          12.22,
+          17.279,
+          0
+        ]
+      ]
+    }
+  ],
+  "linearKeys": [
+    "NDVI",
+    "GVI",
+    "Canopy height",
+    "Tree and shrub visibility",
+    "Grass visibility"
+  ],
+  "linearValues": [
+    "coefficient",
+    "standard error",
+    "significance stars"
+  ]
+}

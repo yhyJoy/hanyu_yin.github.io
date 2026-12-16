@@ -1,0 +1,76 @@
+{
+  "id": "city-networks",
+  "title": "Sustainable network analysis and coordinated development simulation of urban agglomerations from multiple perspectives",
+  "authors": [
+    "Hanyu Yin",
+    "Zhonghao Zhang",
+    "Yi Wan",
+    "Zhi Gao",
+    "Yuxiang Guo",
+    "Rui Xiao"
+  ],
+  "year": 2023,
+  "venue": "Journal of Cleaner Production",
+  "doi": "10.1016/j.jclepro.2023.137378",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "sustainability"
+  ],
+  "summary": "We built a sustainable development network for 27 cities and compared flows of people, traffic, information, goods and capital. An exponential random graph model (ERGM) estimated which factors were associated with collaboration. A greedy algorithm then added partners one step at a time to compare sustainable cooperation with proximity.",
+  "summaryZh": "研究以 27 座城市的可持续发展目标（SDG）表现构建协同网络，结合人口、交通、信息、货物和资金五类流动，用指数随机图模型（ERGM）分析协作关系。随后从四个中心城市分别出发，逐步比较提升整体协作得分与缩短地理距离两种组团策略。",
+  "finding": "Direct cooperation, similar markets, R&D investment and foreign investment were closely associated with coordinated development. Compared with choosing the nearest city, the network strategy brought more peripheral cities into cooperation. Starting with Hangzhou, for example, only the network strategy included Wenzhou in the group of 17.",
+  "findingZh": "城市间的直接合作、相似的市场结构、研发投入和外商投资都与协同发展密切相关。模拟中，按协作得分组团比就近选择更有利于带动外围城市。以杭州为起点扩展至 17 城时，协作策略纳入了温州，就近策略则没有。",
+  "methods": [
+    "Network analysis",
+    "Exponential random graph models",
+    "Simulation"
+  ],
+  "area": "Yangtze River Delta",
+  "media": [
+    {
+      "src": "assets/figures/city-networks-6.webp",
+      "caption": "Figure 6. How groups grow from Hefei, Nanjing, Hangzhou and Shanghai. The three blue panels in each row follow the ERGM strategy and the green panels follow distance.",
+      "captionZh": "图 6　从合肥、南京、杭州和上海出发组建协作网络。每行蓝色三图按 ERGM 协作得分扩展，绿色三图按距离就近扩展。",
+      "alt": "How groups grow from Hefei, Nanjing, Hangzhou and Shanghai. The three blue panels in each row follow the ERGM strategy and the green panels follow distance.",
+      "altZh": "从合肥、南京、杭州和上海出发组建协作网络。每行蓝色三图按 ERGM 协作得分扩展，绿色三图按距离就近扩展。",
+      "credit": "Yin et al., Journal of Cleaner Production (2023)."
+    },
+    {
+      "src": "assets/figures/city-networks-3.webp",
+      "caption": "Figure 3. The sustainability network of 27 cities. Node size represents a city’s SDG score and line weight represents the strength of intercity linkages.",
+      "captionZh": "图 3　长三角 27 城的可持续协同网络。节点大小表示城市 SDG 得分，连线粗细表示城际联系强度。",
+      "alt": "The sustainability network of 27 cities. Node size represents a city’s SDG score and line weight represents the strength of intercity linkages.",
+      "altZh": "长三角 27 城的可持续协同网络。节点大小表示城市 SDG 得分，连线粗细表示城际联系强度。",
+      "credit": "Yin et al., Journal of Cleaner Production (2023)."
+    }
+  ],
+  "question": "Does the nearest city make the best partner?",
+  "shortTitle": "How cities choose their partners",
+  "lead": "A nearby city can be easy to reach. A more distant one may connect the group to new markets and resources. The study asks how those two priorities reshape the Yangtze River Delta.",
+  "related": "delta-sustainability",
+  "story": {
+    "kind": "networks",
+    "data": "network-routes.json"
+  },
+  "exploreLabel": "Compare the two strategies",
+  "shortTitleZh": "城市协同发展的两种路径",
+  "questionZh": "距离最近的城市，是最合适的合作伙伴吗？",
+  "leadZh": "选择邻近城市可以缩短距离，选择联系较强的城市则可能带来新的市场和资源。两种思路会把长三角的城市带向怎样的合作网络？",
+  "areaZh": "长三角城市群",
+  "exploreLabelZh": "对比扩展策略",
+  "teaser": "A nearby city can be easy to reach. A more distant one may connect the group to new markets and resources. The study asks how those two priorities reshape the Yangtze River Delta.",
+  "teaserZh": "选择邻近城市可以缩短距离，选择联系较强的城市则可能带来新的市场和资源。两种思路会把长三角的城市带向怎样的合作网络？",
+  "cover": {
+    "kind": "scene",
+    "src": "assets/covers/city-networks-scene.webp",
+    "alt": "Trains and platforms at Shanghai Hongqiao Railway Station.",
+    "altZh": "上海虹桥站的列车与站台",
+    "author": "Patrick Nagel",
+    "source": "https://commons.wikimedia.org/wiki/File:2010-07-22_Shanghai_Hongqiao_Railway_Station_platform.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "context": "The ERGM score offers one way to plan for sustainable cooperation. It asks what a new partner adds to the group given the cities’ strengths and existing ties. The paper suggests that Hefei strengthen links with Nanjing and Shanghai to support less developed cities in Anhui, and that Hangzhou expand cooperation across provincial borders.",
+  "contextZh": "ERGM 得分提供了一种规划可持续协作的思路。每加入一座城市，就结合各地的发展优势和已有联系，评估整个城市群的协作潜力。论文建议合肥加强与南京、上海的联系，带动安徽省内发展相对滞后的城市，杭州则可进一步拓展跨省合作。"
+}

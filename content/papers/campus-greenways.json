@@ -1,0 +1,71 @@
+{
+  "id": "campus-greenways",
+  "title": "Walking, jogging or cycling? Exploring the associations between campus greenway environment and physical activity using large-scale trajectory data",
+  "authors": [
+    "Yuheng Mao",
+    "Hanyu Yin",
+    "Zhaocheng Bai",
+    "Jiacheng Yin",
+    "Tianyu Xia",
+    "Ling Wang",
+    "Jinguang Zhang",
+    "Dan Chen"
+  ],
+  "year": 2025,
+  "venue": "People and Nature",
+  "doi": "10.1002/pan3.70142",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "health",
+    "built"
+  ],
+  "summary": "We linked 700,742 trajectory points to 121 greenways on 38 Shanghai campuses. We compared walking, jogging and cycling with measures of overhead greenery, vegetation visible at eye level and canopy height.",
+  "summaryZh": "我们将 700,742 个运动轨迹点匹配到上海 38 个校园的 121 条绿道上，分别考察步行、慢跑、骑行与遥感绿量、行人视角绿视率以及冠层高度的关系。",
+  "finding": "The fitted relationship with eye-level greenery was an inverted U for walking and jogging. Only cycling showed a significant linear association with canopy height. Tree and shrub visibility together was positively associated with walking and jogging. Grass alone showed no significant association for any activity.",
+  "findingZh": "步行和慢跑与绿视率呈倒 U 形关系。三类活动中，只有骑行与冠层高度呈显著线性关联。乔木和灌木合计的可见度与步行、慢跑正相关，单独考察草地时，三类活动都未显示显著关联。",
+  "methods": [
+    "Activity trajectories",
+    "Green view index",
+    "Exposure assessment"
+  ],
+  "area": "38 campuses in Shanghai",
+  "media": [],
+  "question": "Does the same greenway suit walkers, joggers and cyclists?",
+  "shortTitle": "Greenways and physical activity",
+  "lead": "The paper places the walking and jogging peaks near a green view index of 0.27. Cycling had no statistically supported peak, and canopy height emerged as a distinctive correlate.",
+  "related": "green-heart",
+  "shortTitleZh": "校园绿道与身体活动",
+  "questionZh": "步行、慢跑和骑行的人偏好同一种绿道吗？",
+  "leadZh": "论文将步行和慢跑的绿视率峰值概括为约 0.27。骑行没有显示出同样的峰值，却与树木冠层高度显著相关。",
+  "areaZh": "上海 38 个校园",
+  "exploreLabelZh": "比较绿视率曲线",
+  "cover": {
+    "src": "assets/covers/campus-greenways.webp",
+    "altZh": "上海交通大学闵行校区植物园步道",
+    "kind": "scene",
+    "alt": "A path through the botanical garden on the Minhang campus of Shanghai Jiao Tong University.",
+    "author": "Ericmetro",
+    "source": "https://commons.wikimedia.org/wiki/File:SJTU_Botanic_Garden.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "context": "Greenway design depends on the activity and the kind of vegetation people encounter. The association between satellite greenness and jogging was weaker in urban than suburban campuses. The fitted peak is a feature of this sample, not a planting target.",
+  "contextZh": "规划绿道时需要区分运动类型、植被层次和校园区位。比如，遥感绿量与慢跑的正向关联在城区校园弱于郊区校园。样本曲线的峰值不能直接当作绿化设计标准。",
+  "story": {
+    "kind": "greenways",
+    "data": "activity-green.json"
+  },
+  "originals": [
+    {
+      "title": "Figure 7 · Activity and exposure to greenery",
+      "titleZh": "图 7 · 绿化暴露与活动的响应曲线",
+      "note": "See section 3.4 for the published curves. Tables 4–6 report model coefficients by activity.",
+      "noteZh": "原文第 3.4 节可查看完整曲线，表 4 至表 6 列出各类活动的回归系数。",
+      "href": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1002/pan3.70142#pan370142-fig-0007"
+    }
+  ],
+  "exploreLabel": "Explore activity curves",
+  "teaser": "The paper places the walking and jogging peaks near a green view index of 0.27. Cycling had no statistically supported peak, and canopy height emerged as a distinctive correlate.",
+  "teaserZh": "论文将步行和慢跑的绿视率峰值概括为约 0.27。骑行没有显示出同样的峰值，却与树木冠层高度显著相关。"
+}

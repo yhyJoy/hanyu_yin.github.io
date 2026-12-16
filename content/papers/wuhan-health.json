@@ -1,0 +1,72 @@
+{
+  "id": "wuhan-health",
+  "title": "Fine-scale risk assessment of COVID-19 in Wuhan based on multisource geographical data",
+  "authors": [
+    "Yao Yao",
+    "Hanyu Yin",
+    "Xinyi Li",
+    "Zijin Guo",
+    "Shuliang Ren",
+    "Ruoyu Wang",
+    "Qingfeng Guan"
+  ],
+  "year": 2021,
+  "venue": "Acta Ecologica Sinica",
+  "doi": "10.5846/stxb202005081143",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "health",
+    "built"
+  ],
+  "summary": "We compared community reports from 983 residential communities in Wuhan through 16 February 2020 with multisource geographic data. We examined how the spatial pattern changed when observations were aggregated into larger administrative areas.",
+  "summaryZh": "研究将截至 2020 年 2 月 16 日武汉 983 个小区的历史通报与多源地理数据相结合，在社区尺度上建立模型，考察行政区汇总对空间差异呈现的影响。",
+  "finding": "In early 2020, estimates were highest in central Wuhan and generally declined towards the periphery, with substantial variation among communities within the same district. The reported test accuracy was 0.85, with a Kappa of 0.70.",
+  "findingZh": "2020 年初，武汉中心区域的估计值总体较高，向外围逐渐降低。同一行政区内不同社区之间仍有明显差异。论文报告的测试准确率为 0.85，Kappa 系数为 0.70。",
+  "methods": [
+    "Multisource geographic data",
+    "Random forests",
+    "Community mapping"
+  ],
+  "area": "Wuhan, China",
+  "titleZh": "基于多源地理数据精细尺度的武汉市人居环境新型冠状病毒肺炎疫情传播风险评估",
+  "media": [
+    {
+      "src": "assets/figures/wuhan-health-4.webp",
+      "caption": "Figure 4. Historical estimates at the community scale in Wuhan in early 2020. The insets show differences within districts.",
+      "captionZh": "图 4　2020 年初武汉社区尺度的历史评估结果。局部放大图展示同一行政区内部的差异。",
+      "alt": "Historical estimates at the community scale in Wuhan in early 2020. The insets show differences within districts.",
+      "altZh": "2020 年初武汉社区尺度的历史评估结果。局部放大图展示同一行政区内部的差异。",
+      "credit": "Yao et al., Acta Ecologica Sinica (2021)."
+    },
+    {
+      "src": "assets/figures/wuhan-health-6.webp",
+      "caption": "Figure 6. Relative contributions of 14 categories of places in the Wuhan risk model.",
+      "alt": "Polar chart of relative variable importance for categories of urban facilities.",
+      "credit": "Yao et al., Acta Ecologica Sinica (2021).",
+      "captionZh": "图 6　武汉风险模型中 14 类场所的相对贡献。",
+      "altZh": "图 6　武汉风险模型中 14 类场所的相对贡献。"
+    }
+  ],
+  "question": "What can a neighbourhood map reveal about a citywide outbreak?",
+  "shortTitle": "Neighbourhood-level health mapping in Wuhan",
+  "lead": "Early reports from 983 residential communities in Wuhan showed how aggregation into large administrative areas can mask local variation.",
+  "related": "infarction",
+  "shortTitleZh": "武汉社区尺度人居环境风险评估",
+  "questionZh": "社区地图能揭示哪些全市统计难以呈现的差异？",
+  "leadZh": "武汉市 983 个居住社区的早期报告显示，行政区尺度汇总可能掩盖社区内部的空间差异。",
+  "areaZh": "中国武汉",
+  "exploreLabelZh": "查看研究",
+  "cover": {
+    "kind": "scene",
+    "src": "assets/covers/wuhan-health-scene.webp",
+    "alt": "Residents at a community entrance in Wuhan, February 2020.",
+    "altZh": "2020 年 2 月武汉社区入口的居民",
+    "author": "Painjet",
+    "source": "https://commons.wikimedia.org/wiki/File:Community_that_is_closed_due_to_2019%E2%80%9320_coronavirus_outbreak_in_Wuhan_on_27_February_2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "context": "Community-scale analysis makes local variation visible when administrative averages conceal it. The map is a historical snapshot of a particular reporting period, and cannot describe current conditions or individual exposure.",
+  "contextZh": "研究表明，空间统计单元的选择会改变对城市内部差异的判断。社区尺度有助于辨认行政区均值掩盖的局部差异。这张历史地图仅对应当时的通报阶段，不能据此判断当前状况或个人暴露。"
+}

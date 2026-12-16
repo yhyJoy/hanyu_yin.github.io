@@ -1,0 +1,56 @@
+[
+  {
+    "id": "built",
+    "name": "Built Environment",
+    "zh": "建成环境",
+    "short": "Building attributes and street imagery",
+    "description": "I use street imagery and building footprints to identify façade materials and other visible attributes, then examine how the built environment varies within and across cities.",
+    "photo": {
+      "src": "assets/topics/built.webp",
+      "alt": "Pedestrians and cyclists beside shopfronts in Shanghai.",
+      "credit": "C A",
+      "url": "https://www.pexels.com/photo/people-on-street-next-to-buildings-2896063/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "altZh": "上海街道的店铺、行人与骑行者"
+    },
+    "shortZh": "建筑属性提取与街景感知",
+    "descriptionZh": "我将街景影像与建筑轮廓匹配，提取立面材料等可见属性，研究不同街区和城市之间的建成环境差异。"
+  },
+  {
+    "id": "sustainability",
+    "name": "Urban Sustainability",
+    "zh": "可持续发展",
+    "short": "City networks, land use and resilience",
+    "description": "How do cities develop together and respond to disruption? My work examines land-use change, connections within urban regions and resilience to flooding.",
+    "photo": {
+      "src": "assets/covers/skyline.webp",
+      "alt": "Shanghai’s towers seen across the Huangpu River from the Bund.",
+      "credit": "Quintin Soloviev",
+      "url": "https://commons.wikimedia.org/wiki/File:Shanghai,_China_skyline.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "altZh": "从外滩隔黄浦江望向陆家嘴"
+    },
+    "shortZh": "城市网络、土地利用与韧性",
+    "descriptionZh": "我研究城市间的联系如何影响区域协同发展，土地利用变化如何伴随环境变化，以及城市怎样应对洪水并逐步恢复。"
+  },
+  {
+    "id": "health",
+    "name": "Public Health",
+    "zh": "公共卫生",
+    "short": "Green space, activity and heart health",
+    "description": "How do everyday environments relate to health? I study associations between neighbourhood conditions, green space, physical activity and cardiovascular outcomes.",
+    "photo": {
+      "src": "assets/topics/health.webp",
+      "alt": "People jogging and cycling along a tree-lined park path.",
+      "credit": "Chris F",
+      "url": "https://www.pexels.com/photo/people-at-the-park-10084238/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "altZh": "公园绿道上的跑步者和骑行者"
+    },
+    "shortZh": "绿地、身体活动与心血管健康",
+    "descriptionZh": "我研究社区环境和可见绿地与日常运动、心血管健康及医疗资源可及性的关系。"
+  }
+]

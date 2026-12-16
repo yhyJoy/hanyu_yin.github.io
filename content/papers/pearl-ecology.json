@@ -1,0 +1,67 @@
+{
+  "id": "pearl-ecology",
+  "title": "Ecological security and structural optimization of land space in the Pearl River Delta Urban Agglomeration: an approach based on the footprint family",
+  "authors": [
+    "Cong Huang",
+    "Jun Liu",
+    "Hanyu Yin",
+    "Zhonghao Zhang",
+    "Wei Cao",
+    "Wenfang Tan",
+    "Xufeng Fei",
+    "Chen Xu",
+    "Lumeng Liu",
+    "Jiali Chen",
+    "Kai Li",
+    "Rui Xiao"
+  ],
+  "year": 2025,
+  "venue": "Environment, Development and Sustainability",
+  "doi": "10.1007/s10668-025-06282-5",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "sustainability"
+  ],
+  "summary": "We examined how pressure on farmland, water and carbon resources varied across the Pearl River Delta. We combined these footprint measures with multi-objective optimisation and the PLUS land-use model to compare possible development patterns.",
+  "summaryZh": "研究通过耕地、水和碳足迹评价珠三角不同城市的生态压力，并将足迹评价与多目标优化和 PLUS 土地利用模拟相结合，比较城市用地与农业用地的空间配置。",
+  "finding": "Water use had the largest per-capita ecological footprint in 2020. Dongguan, Foshan and Guangzhou recorded ecological security indices below 3.6, indicating high vulnerability. Many highly urbanised cities also faced pressure from water pollution and carbon emissions.",
+  "findingZh": "2020 年，人均用水生态足迹在三类足迹中最高。东莞、佛山和广州的生态安全指数低于 3.6，生态脆弱性较高。多个高度城市化地区还同时承受水污染和碳排放压力。",
+  "methods": [
+    "Ecological footprints",
+    "Land-use simulation",
+    "Multi-objective optimization"
+  ],
+  "area": "Pearl River Delta",
+  "media": [],
+  "question": "How much room is there for growth in the Pearl River Delta?",
+  "shortTitle": "Ecological limits and land allocation",
+  "lead": "A regional assessment identified Dongguan, Foshan and Guangzhou as facing particularly high ecological pressure in 2020.",
+  "related": "land-use",
+  "shortTitleZh": "珠三角生态安全与用地优化",
+  "questionZh": "珠三角的城市增长还面临哪些生态约束？",
+  "leadZh": "2020 年的区域评估显示，东莞、佛山和广州的生态压力较高。",
+  "areaZh": "珠三角城市群",
+  "exploreLabelZh": "查看研究",
+  "cover": {
+    "src": "assets/covers/pearl-ecology.webp",
+    "altZh": "广州城市天际线与珠江",
+    "kind": "scene",
+    "alt": "The Pearl River and the Guangzhou skyline.",
+    "author": "Josephua",
+    "source": "https://commons.wikimedia.org/wiki/File:GuangzhouSkyline2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "context": "The authors proposed a 2025 scenario combining 3% urban expansion with an additional 624.77 km² of agricultural land. The scenario illustrates how resource constraints can inform the allocation of land. It does not report observed changes in 2025.",
+  "contextZh": "综合资源承载力和发展需求，论文提出了城市用地扩张 3%、农业用地增加 624.77 平方公里的 2025 年配置情景。这些数值来自规划模拟，不能当作 2025 年实测变化。",
+  "originals": [
+    {
+      "href": "https://link.springer.com/article/10.1007/s10668-025-06282-5",
+      "title": "Ecological security in the Pearl River Delta",
+      "titleZh": "珠三角的生态安全与用地配置",
+      "note": "The published study connects ecological footprints with a 2025 planning scenario.",
+      "noteZh": "从生态足迹到 2025 年规划情景，查看出版社收录的研究摘要与全文入口。"
+    }
+  ]
+}

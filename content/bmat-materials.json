@@ -1,0 +1,43 @@
+{
+  "source": "https://essd.copernicus.org/articles/18/8191/2026/#section3",
+  "sourceLabel": "Yin et al. (2026), §3.2.2",
+  "image": "assets/figures/bmat-3.webp",
+  "classes": [
+    {
+      "name": "Brick",
+      "count": 5502
+    },
+    {
+      "name": "Concrete",
+      "count": 5490
+    },
+    {
+      "name": "Glass",
+      "count": 4804
+    },
+    {
+      "name": "Metal",
+      "count": 2831
+    },
+    {
+      "name": "Other",
+      "count": 1058
+    },
+    {
+      "name": "Stone",
+      "count": 4773
+    },
+    {
+      "name": "Stucco",
+      "count": 7359
+    },
+    {
+      "name": "Tile",
+      "count": 2067
+    },
+    {
+      "name": "Wood",
+      "count": 5521
+    }
+  ]
+}

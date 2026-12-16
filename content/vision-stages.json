@@ -1,0 +1,45 @@
+{
+  "source": "https://doi.org/10.11982/j.supr.20250204",
+  "stages": [
+    [
+      "Street audit",
+      "人工审计",
+      "Is there a physical barrier between the pavement and the road?",
+      "人行道与车道之间有隔离设施吗？",
+      "A surveyor records the railing, signs and crossing conditions on a checklist. The result depends on the survey protocol.",
+      "调查者按清单记录护栏、标识和过街条件。调查标准决定哪些细节会被记录。"
+    ],
+    [
+      "Feature engineering",
+      "特征工程",
+      "Which visual patterns distinguish the railing from the street?",
+      "哪些视觉特征能够区分护栏和道路？",
+      "Edges, colours and repeating vertical lines become hand-designed features. Shadows and changing viewpoints can confuse them.",
+      "边缘、颜色和重复的竖线可以转化为人工设计的特征。阴影和拍摄角度会干扰识别。"
+    ],
+    [
+      "Deep learning",
+      "深度学习",
+      "How much of the scene is occupied by each street element?",
+      "每类街道元素占据画面多大比例？",
+      "A segmentation model can separate riders, buildings and pavement. A pixel share alone cannot explain who feels safe here.",
+      "语义分割可区分骑行者、建筑与路面。像素占比本身无法解释使用者的安全感。"
+    ],
+    [
+      "Self-supervision",
+      "自监督学习",
+      "Which streets have a similar layout?",
+      "哪些街道有相似的空间布局？",
+      "A model can learn visual representations from unlabelled images and retrieve similar streets. Visual similarity still needs local interpretation.",
+      "从未标注影像中学习视觉表征，可用于检索相似街道。视觉相似性仍需结合地方情境解释。"
+    ],
+    [
+      "Vision and language",
+      "视觉语言模型",
+      "How might a rider reach the pavement from here?",
+      "骑行者从这里如何到达人行道？",
+      "A model can relate the railing to the riders and describe a possible route. Finding an actual crossing requires more views or field evidence.",
+      "模型能够描述护栏和骑行者之间的位置关系，推测通行路径。实际过街条件仍需多视角或现场证据验证。"
+    ]
+  ]
+}

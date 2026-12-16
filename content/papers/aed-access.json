@@ -1,0 +1,75 @@
+{
+  "id": "aed-access",
+  "title": "Automated external defibrillator location selection considering myocardial infarction risk and medical resources",
+  "authors": [
+    "Yao Yao",
+    "Ledi Shao",
+    "Hanyu Yin",
+    "Changwu Xu",
+    "Zihao Guo",
+    "Honghuang Chen",
+    "Junyi Cheng",
+    "Xiaotong Zhang",
+    "Jiteng Xie",
+    "Chenqi Feng",
+    "Qingfeng Guan",
+    "Peng Luo"
+  ],
+  "year": 2024,
+  "venue": "Transactions in GIS",
+  "doi": "10.1111/tgis.13223",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "health",
+    "built"
+  ],
+  "summary": "We mapped estimated myocardial infarction risk and access to medical resources in Wuhan. We then compared fixed and mobile automated external defibrillator (AED) locations, asking how to cover the most demand with a limited number of devices.",
+  "summaryZh": "研究把武汉各社区的心肌梗死风险与既有医疗资源的可及性叠加，识别需求较高、服务较少的地区。随后使用设施选址模型，比较在设备数量受限时固定式与移动式自动体外除颤器的布设方案。",
+  "finding": "Some university, industrial and tourist areas had low access despite high demand. With 100 AEDs, accounting for existing hospitals raised modelled four-minute community coverage from 6.1% to 10.7%. With 400, it rose from 38.6% to 42.3%. The 1,015-site scenario reached 55.4% at four minutes and 96.4% at fifteen minutes in Table 1.",
+  "findingZh": "大学城、工业区和部分景区存在需求较高、医疗可及性偏低的情况。计入现有医院后，100 台方案的 4 分钟社区覆盖率由 6.1% 升至 10.7%，400 台方案由 38.6% 升至 42.3%。表 1 中，1,015 台方案的 4 分钟和 15 分钟覆盖率分别为 55.4% 和 96.4%。",
+  "methods": [
+    "Healthcare accessibility",
+    "Location allocation",
+    "Spatial modeling"
+  ],
+  "area": "Wuhan, China",
+  "media": [],
+  "question": "Where would 100 AEDs reach more Wuhan communities?",
+  "shortTitle": "Matching emergency services to local need",
+  "lead": "The same 100 devices covered more communities in the four-minute scenario when the model accounted for hospitals already serving the city.",
+  "related": "infarction",
+  "shortTitleZh": "武汉急救设施的空间配置",
+  "questionZh": "同样投放 100 台 AED，怎样让更多武汉社区受益？",
+  "leadZh": "同样是 100 台自动体外除颤器，把现有医院纳入选址后，模拟 4 分钟可达的社区比例提高了 4.6 个百分点。",
+  "areaZh": "中国武汉",
+  "exploreLabelZh": "模拟 AED 投放",
+  "cover": {
+    "src": "assets/covers/aed-access.webp",
+    "altZh": "武汉地铁汉口火车站站厅",
+    "kind": "scene",
+    "alt": "The concourse of the Hankou Railway Station metro stop, Wuhan.",
+    "author": "そらみみ",
+    "source": "https://commons.wikimedia.org/wiki/File:View_in_Hankou_Railway_Station_%28Wuhan_Metro%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "context": "Using existing hospitals as part of the network can shift new devices towards gaps in coverage. The study considers mobile deployment for resource-constrained settings. These are simulated travel-time scenarios, with no measurements of emergency response or survival.",
+  "contextZh": "在设备数量受限时，把医院已有的服务能力纳入选址，有助于把新增设备投向覆盖缺口。论文也讨论了移动部署的补充作用。这里衡量的是模拟可达性，实际响应时间和患者结局仍需单独评估。",
+  "story": {
+    "kind": "aed",
+    "data": "aed-siting.json"
+  },
+  "originals": [
+    {
+      "title": "Figures 4 and 5 · AED siting in Wuhan",
+      "titleZh": "图 4、5 · 武汉 AED 选址方案",
+      "note": "Section 3.3 shows locations for the two coverage models, including the effect of accounting for hospitals.",
+      "noteZh": "原文第 3.3 节展示两类选址模型的空间分布，以及考虑医院前后的布点变化。",
+      "href": "https://onlinelibrary.wiley.com/doi/full/10.1111/tgis.13223#tgis13223-fig-0004"
+    }
+  ],
+  "exploreLabel": "Test AED scenarios",
+  "teaser": "The same 100 devices covered more communities in the four-minute scenario when the model accounted for hospitals already serving the city.",
+  "teaserZh": "同样是 100 台自动体外除颤器，把现有医院纳入选址后，模拟 4 分钟可达的社区比例提高了 4.6 个百分点。"
+}

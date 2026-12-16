@@ -1,0 +1,126 @@
+{
+  "id": "bmat",
+  "exploreLabel": "Explore BMAT",
+  "title": "BMAT: a footprint-level building facade material dataset for 73 major cities worldwide",
+  "authors": [
+    "Hanyu Yin",
+    "Fan Zhang",
+    "Yuqing Wang",
+    "Lun Wu",
+    "Yu Liu"
+  ],
+  "year": 2026,
+  "venue": "Earth System Science Data",
+  "doi": "10.5194/essd-18-8191-2026",
+  "type": "Data paper",
+  "status": "Published",
+  "topics": [
+    "built",
+    "sustainability"
+  ],
+  "summary": "We linked more than 147 million street images taken between 2007 and 2025 to individual building footprints. We used 39,405 manually labelled examples to train and test a vision–language model that assigns the dominant visible façade material to each building and year.",
+  "summaryZh": "我们把 2007 至 2025 年间超过 1.47 亿张街景影像与单栋建筑轮廓匹配，用 39,405 个手工标注样本训练和测试视觉语言模型。对有可用街景的年份，记录每栋建筑临街立面的主要可见材料。",
+  "finding": "The model reached an F1 score of 0.91 on held-out images. Across 73 cities, BMAT resolves nine material classes for 22.09 million buildings. Tile façades were particularly prevalent in Chinese cities. Repeated views showed increasing glass shares in several cities, alongside distinct patterns of material turnover.",
+  "findingZh": "模型在独立测试集上的 F1 为 0.91。BMAT 为全球 73 座城市、2,209 万栋建筑提供九类立面材料记录。瓷砖立面在中国城市更常见。多期街景还揭示了多个城市玻璃立面占比上升，而材料更替程度存在城市差异。",
+  "methods": [
+    "Street-view imagery",
+    "Vision-language models",
+    "Building footprints"
+  ],
+  "area": "73 cities worldwide",
+  "resources": [
+    {
+      "label": "Code",
+      "url": "https://github.com/yhyJoy/BMAT"
+    },
+    {
+      "label": "Dataset",
+      "url": "https://doi.org/10.6084/m9.figshare.31569370"
+    },
+    {
+      "label": "Model",
+      "url": "https://huggingface.co/yinjoy30/BMAT"
+    }
+  ],
+  "media": [
+    {
+      "src": "assets/figures/bmat-6.webp",
+      "caption": "Figure 6. Building-level facade materials in a global sample of 73 cities.",
+      "alt": "Study map and examples comparing mapped building footprints and aerial images.",
+      "credit": "Yin et al., BMAT preprint (2026), CC BY 4.0. Aerial images from Google Earth Pro. Imagery © 2025 Landsat / Copernicus. Map data © 2025 Google.",
+      "captionZh": "图 6　全球 73 座城市的分布与建筑立面材料示例。",
+      "altZh": "图 6　全球 73 座城市的分布与建筑立面材料示例。"
+    },
+    {
+      "src": "assets/figures/bmat-13.webp",
+      "caption": "Figure 13. Changes in façade material shares across five cities, with before-and-after street views illustrating individual material transitions.",
+      "captionZh": "图 13　五座城市的立面材料占比如何变化。下方街景对照展示具体建筑的材料变化实例。",
+      "alt": "Changes in façade material shares across five cities, with before-and-after street views illustrating individual material transitions.",
+      "altZh": "五座城市的立面材料占比如何变化。下方街景对照展示具体建筑的材料变化实例。",
+      "credit": "Yin et al., BMAT preprint (2026), CC BY 4.0."
+    },
+    {
+      "src": "assets/figures/bmat-3.webp",
+      "caption": "Figure 3. Street views illustrate the nine facade material classes used for training.",
+      "alt": "Nine rows of facade photographs show examples of brick, concrete, glass, metal, stone, stucco, tile, wood, and other materials.",
+      "credit": "Yin et al., BMAT preprint (2026), CC BY 4.0.",
+      "captionZh": "图 3　九种立面材料的街景训练样本。",
+      "altZh": "图 3　九种立面材料的街景训练样本。"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "city-coverage",
+      "data": "bmat-coverage.json",
+      "source": "https://essd.copernicus.org/articles/18/8191/2026/#section4"
+    },
+    {
+      "type": "material-samples",
+      "data": "bmat-materials.json"
+    }
+  ],
+  "news": {
+    "date": "2026-11-10",
+    "label": "Nov 2026",
+    "text": "BMAT is published in Earth System Science Data, with open building material records for 73 cities.",
+    "textZh": "BMAT 论文正式发表于 Earth System Science Data，开放全球 73 城建筑材料数据。"
+  },
+  "question": "How do façade materials vary across cities and over time?",
+  "shortTitle": "BMAT: Mapping façade materials worldwide",
+  "lead": "BMAT links street views to 22.09 million buildings in 73 cities. Repeated views let us trace the dominant façade material at a single address over time.",
+  "related": "street-vision",
+  "story": {
+    "kind": "buildings",
+    "data": "districts.json"
+  },
+  "shortTitleZh": "BMAT · 全球建筑立面材料数据集",
+  "questionZh": "不同城市的建筑立面材料有何差异，又如何随时间变化？",
+  "leadZh": "BMAT 将 73 座城市的街景与 2,209 万栋建筑的轮廓匹配。利用不同年份的街景，可以追踪同一栋建筑临街立面的主要材料。",
+  "areaZh": "全球 73 座城市",
+  "exploreLabelZh": "探索建筑材料",
+  "teaser": "BMAT links street views to 22.09 million buildings in 73 cities. Repeated views let us trace the dominant façade material at a single address over time.",
+  "teaserZh": "BMAT 将 73 座城市的街景与 2,209 万栋建筑的轮廓匹配。利用不同年份的街景，可以追踪同一栋建筑临街立面的主要材料。",
+  "cover": {
+    "src": "assets/covers/bmat.webp",
+    "altZh": "全球城市分布与纽约单栋建筑立面材料对照",
+    "kind": "figure",
+    "alt": "Global coverage, New York imagery and mapped façade materials.",
+    "figure": "6",
+    "source": "https://doi.org/10.5194/essd-2026-345"
+  },
+  "context": "Linking street imagery to individual footprints lets researchers examine material patterns within cities and revisit the same building over time. Coverage varies with street visibility. A changed label needs verification against the imagery, particularly for buildings with mixed façades.",
+  "contextZh": "把材料属性落实到单栋建筑，既能比较城市内部的空间分布，也能追踪同一建筑的历年记录。不同城市的街景覆盖率有差异，多材料立面还会受拍摄视角影响，认定实际改造前需回看影像。",
+  "publicResource": {
+    "anchor": "timeline",
+    "browse": "Browse building histories →",
+    "browseZh": "浏览单栋建筑记录 →",
+    "article": "Data paper ↗",
+    "articleZh": "数据论文 ↗",
+    "kind": "Global dataset · BMAT",
+    "kindZh": "全球数据集 · BMAT",
+    "description": "Explore façade materials for 22.09 million buildings in 73 cities. Each footprint includes the dominant material where visible, with dated records when multiple street views are available.",
+    "descriptionZh": "覆盖 73 座城市、2,209 万栋建筑，记录每栋建筑的主要可见立面材料。有多期街景时，可进一步查看带年份的材料记录。",
+    "format": "GeoPackage by city · 9 material classes · 2007–2025",
+    "formatZh": "按城市提供 GeoPackage · 9 类材料 · 2007—2025 年"
+  }
+}

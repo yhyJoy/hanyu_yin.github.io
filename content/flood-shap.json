@@ -1,0 +1,79 @@
+{
+  "source": "https://doi.org/10.1016/j.ijdrr.2025.105608",
+  "indices": [
+    [
+      "NLL",
+      "Light loss",
+      "夜光损失量"
+    ],
+    [
+      "NLLR",
+      "Loss ratio",
+      "夜光损失率"
+    ],
+    [
+      "SNLR",
+      "Recovery speed",
+      "夜光恢复速度"
+    ],
+    [
+      "SLD",
+      "Disaster severity",
+      "灾情等级"
+    ]
+  ],
+  "cities": [
+    {
+      "name": "Beijing",
+      "zh": "北京",
+      "figure": 14,
+      "file": "resilience-14.webp",
+      "width": 1658,
+      "height": 1721,
+      "cols": [
+        [
+          "Facilities",
+          "设施 POI"
+        ],
+        [
+          "Road density",
+          "道路密度"
+        ],
+        [
+          "Leisure",
+          "娱乐 POI"
+        ],
+        [
+          "NDVI",
+          "植被指数 NDVI"
+        ]
+      ]
+    },
+    {
+      "name": "Tianjin",
+      "zh": "天津",
+      "figure": 15,
+      "file": "resilience-15.webp",
+      "width": 1658,
+      "height": 1723,
+      "cols": [
+        [
+          "Facilities",
+          "设施 POI"
+        ],
+        [
+          "Road density",
+          "道路密度"
+        ],
+        [
+          "Business",
+          "商务 POI"
+        ],
+        [
+          "River density",
+          "河网密度"
+        ]
+      ]
+    }
+  ]
+}

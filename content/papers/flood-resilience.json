@@ -1,0 +1,92 @@
+{
+  "id": "flood-resilience",
+  "title": "Urban flood resilience assessment and driving effects exploration: A case study of the Beijing-Tianjin-Hebei urban agglomeration",
+  "authors": [
+    "Hanyu Yin",
+    "Fan Zhang",
+    "Wenfang Tan",
+    "Cong Huang",
+    "Rui Xiao"
+  ],
+  "year": 2025,
+  "venue": "International Journal of Disaster Risk Reduction",
+  "doi": "10.1016/j.ijdrr.2025.105608",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "sustainability",
+    "built"
+  ],
+  "summary": "We tracked declines and recovery in night-time light across grids, counties and cities. Radar imagery helped check where flooding occurred. At city scale, we compared light and mobility records. A random forest model with SHAP then related local recovery to roads, buildings and land use.",
+  "summaryZh": "我们在网格、区县和城市三个尺度追踪夜光下降及恢复过程，利用雷达影像核对受淹范围，在城市尺度与人口流动记录对照。随后结合随机森林和 SHAP，分析道路、建筑及用地特征与恢复表现的关系。",
+  "finding": "Economically developed areas within cities generally showed greater resilience, yet severe damage occurred in some urban and suburban areas. Inside Beijing’s Sixth Ring Road, facility density generally contributed positively to total light loss and negatively to the share lost. In Tianjin, the sign of the contribution from business facilities varied between the centre, suburban clusters and the periphery.",
+  "findingZh": "城市内部经济较发达的地区总体韧性较好，但部分城区和郊区仍受损严重。北京六环内，设施密度对夜光损失量多呈正向贡献，对损失率却多呈负向贡献。天津的商务设施在中心城区、郊区组团和外围地区呈现不同的贡献方向。",
+  "methods": [
+    "Remote sensing",
+    "Mobility data",
+    "Interpretable machine learning"
+  ],
+  "area": "Beijing–Tianjin–Hebei",
+  "media": [
+    {
+      "src": "assets/figures/resilience-14.webp",
+      "caption": "Figure 14. Beijing. Each column maps a local driver’s contribution to four measures of flood impact and recovery.",
+      "captionZh": "图 14　北京各因子的局部 SHAP 值。同一列对照该因子在四项受损与恢复指标中的空间差异。",
+      "alt": "Beijing. Each column maps a local driver’s contribution to four measures of flood impact and recovery.",
+      "altZh": "北京各因子的局部 SHAP 值。同一列对照该因子在四项受损与恢复指标中的空间差异。",
+      "credit": "Yin et al., International Journal of Disaster Risk Reduction (2025)."
+    },
+    {
+      "src": "assets/figures/resilience-15.webp",
+      "caption": "Figure 15. Tianjin. Compare the direction of local SHAP contributions across the centre, suburban clusters and outskirts.",
+      "captionZh": "图 15　天津各因子的局部 SHAP 值。对照中心城区、郊区组团与外围地区的贡献方向。",
+      "alt": "Tianjin. Compare the direction of local SHAP contributions across the centre, suburban clusters and outskirts.",
+      "altZh": "天津各因子的局部 SHAP 值。对照中心城区、郊区组团与外围地区的贡献方向。",
+      "credit": "Yin et al., International Journal of Disaster Risk Reduction (2025)."
+    },
+    {
+      "src": "assets/figures/resilience-12.webp",
+      "caption": "Figure 12. Random forest models for four resilience measures. Global importance rankings and distributions of SHAP values.",
+      "captionZh": "图 12　四项韧性指标的随机森林结果。左侧为因子重要性排序，右侧为 SHAP 值分布。",
+      "alt": "Random forest models for four resilience measures. Global importance rankings and distributions of SHAP values.",
+      "altZh": "四项韧性指标的随机森林结果。左侧为因子重要性排序，右侧为 SHAP 值分布。",
+      "credit": "Yin et al., International Journal of Disaster Risk Reduction (2025)."
+    },
+    {
+      "src": "assets/figures/resilience-11.webp",
+      "caption": "Figure 11. Model fit for changes in nighttime lights and mobility at different spatial scales.",
+      "captionZh": "图 11　不同空间尺度下，夜光与人口流动变化之间的拟合结果。",
+      "alt": "Model fit for changes in nighttime lights and mobility at different spatial scales.",
+      "altZh": "不同空间尺度下，夜光与人口流动变化之间的拟合结果。",
+      "credit": "Yin et al., International Journal of Disaster Risk Reduction (2025)."
+    }
+  ],
+  "question": "Can a neighbourhood lose more light yet recover faster?",
+  "shortTitle": "When do lights and mobility recover together?",
+  "lead": "During the 2023 floods, some busy urban areas lost a large amount of light yet recovered quickly. Their starting brightness, daily activity and infrastructure help explain why the measures diverge.",
+  "related": "flood-lives",
+  "shortTitleZh": "夜光与人口流动揭示的洪水韧性",
+  "questionZh": "夜光损失更多的街区，为什么可能恢复得更快？",
+  "leadZh": "2023 年京津冀洪灾中，一些活动密集的城区损失了大量夜光，却较快恢复。把夜光、人口流动和街区特征放在一起，才能看清这种差异。",
+  "areaZh": "京津冀城市群",
+  "exploreLabelZh": "对照 SHAP 空间分布",
+  "teaser": "During the 2023 floods, some busy urban areas lost a large amount of light yet recovered quickly. Their starting brightness, daily activity and infrastructure help explain why the measures diverge.",
+  "teaserZh": "2023 年京津冀洪灾中，一些活动密集的城区损失了大量夜光，却较快恢复。把夜光、人口流动和街区特征放在一起，才能看清这种差异。",
+  "story": {
+    "kind": "resilience",
+    "data": "recovery.json"
+  },
+  "exploreLabel": "Compare spatial effects",
+  "cover": {
+    "kind": "scene",
+    "src": "assets/covers/flood-resilience-scene.webp",
+    "alt": "A flooded avenue in Zhuozhou, Hebei, 2 August 2023.",
+    "altZh": "2023 年 8 月 2 日河北涿州被洪水淹没的道路",
+    "author": "China News Service",
+    "source": "https://commons.wikimedia.org/wiki/File:2023%E5%B9%B4%E6%B6%BF%E5%B7%9E%E6%B1%9B%E6%83%85_Zhuozhou_flood_01_20230802.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "context": "City averages conceal differences in where damage is greatest and where recovery is slowest. Residential, office and transport areas generally recovered faster than public service areas. Assessing loss and recovery separately at the grid scale helps identify where different responses are needed. SHAP explains model predictions and cannot establish causality.",
+  "contextZh": "全市平均值会掩盖受损程度与恢复速度的局部差异。居住、办公和交通区域总体比公共服务区域恢复得快。把受损与恢复分开评估，并细化到网格，才能识别需要不同恢复措施的地区。SHAP 解释的是模型预测，不能据此推定因果。"
+}

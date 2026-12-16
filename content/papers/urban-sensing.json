@@ -1,0 +1,56 @@
+{
+  "id": "urban-sensing",
+  "title": "Human-Centered Computer Vision for Urban Sensing",
+  "authors": [
+    "Hanyu Yin",
+    "Fan Zhang"
+  ],
+  "year": 2025,
+  "venue": "GeoAI and Human Geography",
+  "doi": "10.1007/978-3-031-87421-5_6",
+  "type": "Book chapter",
+  "status": "Published",
+  "topics": [
+    "built"
+  ],
+  "summary": "This chapter reviews how computer vision measures the built environment and how researchers can connect visible features to behaviour, social interaction and daily needs. It starts from the person using a space and asks what a camera can capture about their experience.",
+  "summaryZh": "本章梳理计算机视觉如何测量城市物质环境，讨论怎样将可见的空间要素与行为、社会互动和日常需求联系起来。出发点是使用空间的人，以及镜头能够记录其体验的哪些方面。",
+  "finding": "The chapter connects three questions that a physical inventory alone leaves open. Who uses the space, how do people interact there, and which everyday needs does it serve? A crossing visible in a street image, for example, still needs to be understood in relation to pedestrian behaviour.",
+  "findingZh": "本章把城市视觉感知延伸到人的行为模式、社会互动和生活需求。例如，街景可以记录过街设施的位置，行人的实际路线和交往活动才能进一步说明这些设施服务了谁、满足了哪些需要。",
+  "methods": [
+    "Computer vision",
+    "Urban sensing"
+  ],
+  "area": "Urban environments",
+  "media": [],
+  "question": "Whose experience does a street image capture?",
+  "shortTitle": "Human-centred computer vision",
+  "lead": "A street image records the physical environment from one viewpoint. This chapter asks how those observations can help us understand the people who use the space.",
+  "related": "bmat",
+  "shortTitleZh": "以人为中心的城市视觉感知",
+  "questionZh": "一张街景照片反映了谁的体验？",
+  "leadZh": "本章从城市空间的特定视角出发，讨论视觉观测如何帮助理解空间中的人、活动和社会互动。",
+  "areaZh": "城市空间",
+  "exploreLabelZh": "阅读章节",
+  "cover": {
+    "src": "assets/covers/urban-sensing.webp",
+    "altZh": "武汉大学校门附近过街的人群",
+    "kind": "scene",
+    "alt": "Pedestrians crossing the road near Wuhan University.",
+    "author": "Tauno Tõhk",
+    "source": "https://commons.wikimedia.org/wiki/File:2012-03-24_crossing_the_road_in_Wuhan.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "context": "The chapter proposes starting with a question about residents and then choosing the visual evidence and behavioural observations needed to answer it. This helps connect image analysis with planning decisions and quality of life.",
+  "contextZh": "以人为中心的城市感知从居民面临的具体问题出发，再选择影像特征和行为证据，使视觉分析能够为规划决策和生活质量评价提供依据。",
+  "originals": [
+    {
+      "href": "https://link.springer.com/chapter/10.1007/978-3-031-87421-5_6",
+      "title": "Human-centred urban sensing",
+      "titleZh": "以人为中心的城市感知",
+      "note": "Read the chapter overview on visual evidence, human behaviour and planning.",
+      "noteZh": "查看出版社的章节概览，了解如何将视觉证据与人的行为联系起来。"
+    }
+  ]
+}

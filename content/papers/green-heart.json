@@ -1,0 +1,78 @@
+{
+  "id": "green-heart",
+  "exploreLabel": "Explore mortality estimates",
+  "title": "More visible greenspace, stronger heart? Evidence from ischaemic heart disease emergency department visits by middle-aged and older adults in Hubei, China",
+  "authors": [
+    "Yao Yao",
+    "Changwu Xu",
+    "Hanyu Yin",
+    "Ledi Shao",
+    "Ruoyu Wang"
+  ],
+  "year": 2022,
+  "venue": "Landscape and Urban Planning",
+  "doi": "10.1016/j.landurbplan.2022.104444",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "health",
+    "built"
+  ],
+  "summary": "The study included 4,224 patients aged 40 or over who sought emergency care for ischaemic heart disease at one Hubei hospital between 2016 and 2019. We measured grass and trees visible in street images within 600 m of each home, then examined mortality and recovery among survivors.",
+  "summaryZh": "研究纳入 2016 至 2019 年在湖北省人民医院急诊就诊的 4,224 名 40 岁及以上缺血性心脏病患者。我们分开测量住所 600 米范围内街景中可见的草地和树木，再分析死亡情况及幸存者的恢复时间。",
+  "finding": "The group with the most visible grass had lower adjusted odds of death than the group with the least (OR 0.701, 95% CI 0.472–0.942). Survivors also had a shorter recovery time. Neither outcome showed the same significant association with tree visibility.",
+  "findingZh": "可见草地最多的一组与最少的一组相比，调整后的死亡优势比为 0.701（95% 置信区间 0.472–0.942），幸存者的恢复时间也较短。树木可见度与这两项结局均未表现出同样的显著关联。",
+  "methods": [
+    "Street-view imagery",
+    "Exposure assessment",
+    "Observational analysis"
+  ],
+  "area": "Hubei, China",
+  "media": [
+    {
+      "src": "assets/figures/green-heart-table-2.webp",
+      "caption": "Table 2. Street-view greenery and mortality among patients treated for ischaemic heart disease.",
+      "alt": "Regression table with odds ratios and confidence intervals for measures of grass and tree exposure.",
+      "credit": "Yao et al., Landscape and Urban Planning (2022).",
+      "captionZh": "表 2　缺血性心脏病急诊患者的街景绿化暴露与死亡优势。",
+      "altZh": "表 2　缺血性心脏病急诊患者的街景绿化暴露与死亡优势。"
+    },
+    {
+      "src": "assets/figures/green-heart-table-3.webp",
+      "caption": "Table 3. Recovery time among surviving patients by quartile of tree and grass visibility, adjusted for individual and neighbourhood covariates.",
+      "captionZh": "表 3　幸存患者的康复时间与树木、草地可见度四分位组的关联。模型调整了个人及社区层面的协变量。",
+      "alt": "Recovery time among surviving patients by quartile of tree and grass visibility, adjusted for individual and neighbourhood covariates.",
+      "altZh": "幸存患者的康复时间与树木、草地可见度四分位组的关联。模型调整了个人及社区层面的协变量。",
+      "credit": "Yao et al., Landscape and Urban Planning (2022)."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "greenspace-odds",
+      "data": "green-heart-results.json"
+    }
+  ],
+  "question": "Do visible grass and trees tell the same story about heart health?",
+  "shortTitle": "Green space and cardiac outcomes",
+  "lead": "Among 4,224 emergency patients in Hubei, more visible grass near home was associated with lower odds of death and shorter recovery among survivors. Tree visibility showed no clear association.",
+  "related": "campus-greenways",
+  "shortTitleZh": "可见绿地与心血管健康",
+  "questionZh": "看得见的草地与树木，和心脏健康有相同的关联吗？",
+  "leadZh": "在湖北 4,224 名急诊患者中，住所周边草地更可见与较低的死亡比值和较短的恢复时间相关，树木可见度没有显示出相同的关联。",
+  "areaZh": "中国湖北省",
+  "exploreLabelZh": "比较不同绿化暴露组",
+  "cover": {
+    "src": "assets/covers/green-heart.webp",
+    "altZh": "武汉华中农业大学植物园的树木和草地",
+    "kind": "scene",
+    "alt": "Trees and lawn at Huazhong Agricultural University in Wuhan.",
+    "author": "Lars Juhl Jensen",
+    "source": "https://commons.wikimedia.org/wiki/File:Garden_At_Huazhong_Agricultural_University_Wuhan_%28263978353%29.jpeg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "context": "Separating grass from trees revealed an association that a single greenery measure could obscure. The study concerned emergency patients with ischaemic heart disease. Its results cannot establish that changing vegetation would alter clinical outcomes.",
+  "contextZh": "将草地与树木分开测量，能发现总绿量可能掩盖的差异。研究对象为已经急诊就医的缺血性心脏病患者，观察结果不足以证明改变绿化配置会改变患者结局。",
+  "teaser": "Among 4,224 emergency patients in Hubei, more visible grass near home was associated with lower odds of death and shorter recovery among survivors. Tree visibility showed no clear association.",
+  "teaserZh": "在湖北 4,224 名急诊患者中，住所周边草地更可见与较低的死亡比值和较短的恢复时间相关，树木可见度没有显示出相同的关联。"
+}

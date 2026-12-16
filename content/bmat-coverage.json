@@ -1,0 +1,586 @@
+[
+  {
+    "city": "Amsterdam",
+    "total": 200275,
+    "rate": 70.44,
+    "with": 141070,
+    "lon": 4.89,
+    "lat": 52.374
+  },
+  {
+    "city": "Bangalore",
+    "total": 1071026,
+    "rate": 59.28,
+    "with": 634948,
+    "lon": 77.594,
+    "lat": 12.972
+  },
+  {
+    "city": "Bangkok",
+    "total": 1768080,
+    "rate": 43.48,
+    "with": 768713,
+    "lon": 100.501,
+    "lat": 13.754
+  },
+  {
+    "city": "Barcelona",
+    "total": 74984,
+    "rate": 81.61,
+    "with": 61196,
+    "lon": 2.159,
+    "lat": 41.389
+  },
+  {
+    "city": "Beijing",
+    "total": 809109,
+    "rate": 38.14,
+    "with": 308555,
+    "lon": 116.397,
+    "lat": 39.907
+  },
+  {
+    "city": "Berlin",
+    "total": 577968,
+    "rate": 48.42,
+    "with": 279872,
+    "lon": 13.411,
+    "lat": 52.524
+  },
+  {
+    "city": "Bogota",
+    "total": 2226860,
+    "rate": 47.35,
+    "with": 1054336,
+    "lon": -74.082,
+    "lat": 4.61
+  },
+  {
+    "city": "Boston",
+    "total": 105841,
+    "rate": 88.08,
+    "with": 93227,
+    "lon": -71.06,
+    "lat": 42.358
+  },
+  {
+    "city": "Buenos Aires",
+    "total": 494210,
+    "rate": 65.84,
+    "with": 325364,
+    "lon": -58.377,
+    "lat": -34.613
+  },
+  {
+    "city": "Cape Town",
+    "total": 1460930,
+    "rate": 59.23,
+    "with": 865241,
+    "lon": 18.423,
+    "lat": -33.926
+  },
+  {
+    "city": "Changchun",
+    "total": 432388,
+    "rate": 17.19,
+    "with": 74336,
+    "lon": 125.323,
+    "lat": 43.88
+  },
+  {
+    "city": "Changsha",
+    "total": 150244,
+    "rate": 48.26,
+    "with": 72507,
+    "lon": 112.971,
+    "lat": 28.199
+  },
+  {
+    "city": "Chengdu",
+    "total": 216643,
+    "rate": 42.88,
+    "with": 92899,
+    "lon": 104.067,
+    "lat": 30.667
+  },
+  {
+    "city": "Chicago",
+    "total": 832709,
+    "rate": 89.09,
+    "with": 741837,
+    "lon": -87.65,
+    "lat": 41.85
+  },
+  {
+    "city": "Chongqing",
+    "total": 95572,
+    "rate": 38.84,
+    "with": 37117,
+    "lon": 106.558,
+    "lat": 29.56
+  },
+  {
+    "city": "Dakar",
+    "total": 139256,
+    "rate": 65.2,
+    "with": 90788,
+    "lon": -17.444,
+    "lat": 14.694
+  },
+  {
+    "city": "Dalian",
+    "total": 187932,
+    "rate": 44.46,
+    "with": 83553,
+    "lon": 121.602,
+    "lat": 38.912
+  },
+  {
+    "city": "Delhi",
+    "total": 1212355,
+    "rate": 29.92,
+    "with": 362766,
+    "lon": 77.231,
+    "lat": 28.652
+  },
+  {
+    "city": "Dubai",
+    "total": 372717,
+    "rate": 20.66,
+    "with": 76992,
+    "lon": 55.309,
+    "lat": 25.077
+  },
+  {
+    "city": "Fuzhou",
+    "total": 95964,
+    "rate": 42.57,
+    "with": 40855,
+    "lon": 119.306,
+    "lat": 26.061
+  },
+  {
+    "city": "Guangzhou",
+    "total": 596421,
+    "rate": 38.75,
+    "with": 231084,
+    "lon": 113.25,
+    "lat": 23.117
+  },
+  {
+    "city": "Guiyang",
+    "total": 96587,
+    "rate": 27.37,
+    "with": 26440,
+    "lon": 106.717,
+    "lat": 26.583
+  },
+  {
+    "city": "Haikou",
+    "total": 82703,
+    "rate": 35.3,
+    "with": 29197,
+    "lon": 110.347,
+    "lat": 20.034
+  },
+  {
+    "city": "Hangzhou",
+    "total": 721026,
+    "rate": 21.93,
+    "with": 158114,
+    "lon": 120.161,
+    "lat": 30.294
+  },
+  {
+    "city": "Harbin",
+    "total": 246935,
+    "rate": 23.85,
+    "with": 58893,
+    "lon": 126.65,
+    "lat": 45.75
+  },
+  {
+    "city": "Hefei",
+    "total": 183558,
+    "rate": 35.64,
+    "with": 65424,
+    "lon": 117.281,
+    "lat": 31.864
+  },
+  {
+    "city": "Hohhot",
+    "total": 221172,
+    "rate": 19.78,
+    "with": 43741,
+    "lon": 111.652,
+    "lat": 40.811
+  },
+  {
+    "city": "Hong Kong",
+    "total": 197589,
+    "rate": 49.35,
+    "with": 97512,
+    "lon": 114.175,
+    "lat": 22.278
+  },
+  {
+    "city": "Istanbul",
+    "total": 1151729,
+    "rate": 68.11,
+    "with": 784412,
+    "lon": 28.95,
+    "lat": 41.014
+  },
+  {
+    "city": "Jakarta",
+    "total": 1912973,
+    "rate": 55.21,
+    "with": 1056179,
+    "lon": 106.845,
+    "lat": -6.215
+  },
+  {
+    "city": "Jinan",
+    "total": 100604,
+    "rate": 50.16,
+    "with": 50462,
+    "lon": 116.997,
+    "lat": 36.668
+  },
+  {
+    "city": "Lagos",
+    "total": 1592688,
+    "rate": 46.74,
+    "with": 744357,
+    "lon": 3.395,
+    "lat": 6.454
+  },
+  {
+    "city": "Lanzhou",
+    "total": 36181,
+    "rate": 43.02,
+    "with": 15565,
+    "lon": 103.84,
+    "lat": 36.057
+  },
+  {
+    "city": "Lhasa",
+    "total": 96256,
+    "rate": 22.79,
+    "with": 21936,
+    "lon": 91.1,
+    "lat": 29.65
+  },
+  {
+    "city": "London",
+    "total": 1501352,
+    "rate": 83.84,
+    "with": 1258792,
+    "lon": -0.126,
+    "lat": 51.509
+  },
+  {
+    "city": "Los Angeles",
+    "total": 1100371,
+    "rate": 77.11,
+    "with": 848444,
+    "lon": -118.244,
+    "lat": 34.052
+  },
+  {
+    "city": "Mexico City",
+    "total": 1593166,
+    "rate": 59.52,
+    "with": 948183,
+    "lon": -99.128,
+    "lat": 19.428
+  },
+  {
+    "city": "Moscow",
+    "total": 260956,
+    "rate": 42.24,
+    "with": 110222,
+    "lon": 37.618,
+    "lat": 55.752
+  },
+  {
+    "city": "Mumbai",
+    "total": 404062,
+    "rate": 23.25,
+    "with": 93962,
+    "lon": 72.883,
+    "lat": 19.073
+  },
+  {
+    "city": "Nairobi",
+    "total": 724700,
+    "rate": 31.6,
+    "with": 228988,
+    "lon": 36.817,
+    "lat": -1.283
+  },
+  {
+    "city": "Nanchang",
+    "total": 180481,
+    "rate": 39.32,
+    "with": 70973,
+    "lon": 115.853,
+    "lat": 28.684
+  },
+  {
+    "city": "Nanjing",
+    "total": 581126,
+    "rate": 19.27,
+    "with": 112001,
+    "lon": 118.778,
+    "lat": 32.062
+  },
+  {
+    "city": "Nanning",
+    "total": 185928,
+    "rate": 32.57,
+    "with": 60565,
+    "lon": 108.317,
+    "lat": 22.817
+  },
+  {
+    "city": "New York",
+    "total": 1091533,
+    "rate": 85.25,
+    "with": 930542,
+    "lon": -74.006,
+    "lat": 40.714
+  },
+  {
+    "city": "Ningbo",
+    "total": 503086,
+    "rate": 21.58,
+    "with": 108548,
+    "lon": 121.549,
+    "lat": 29.878
+  },
+  {
+    "city": "Ottawa",
+    "total": 349865,
+    "rate": 81.73,
+    "with": 285941,
+    "lon": -75.698,
+    "lat": 45.411
+  },
+  {
+    "city": "Paris",
+    "total": 105390,
+    "rate": 72.17,
+    "with": 76060,
+    "lon": 2.349,
+    "lat": 48.853
+  },
+  {
+    "city": "Qingdao",
+    "total": 167654,
+    "rate": 44.33,
+    "with": 74315,
+    "lon": 120.38,
+    "lat": 36.065
+  },
+  {
+    "city": "Rio de Janeiro",
+    "total": 1467922,
+    "rate": 52.76,
+    "with": 774478,
+    "lon": -43.182,
+    "lat": -22.906
+  },
+  {
+    "city": "Rome",
+    "total": 239098,
+    "rate": 66.92,
+    "with": 160016,
+    "lon": 12.511,
+    "lat": 41.892
+  },
+  {
+    "city": "San Francisco",
+    "total": 163766,
+    "rate": 89.17,
+    "with": 146030,
+    "lon": -122.419,
+    "lat": 37.775
+  },
+  {
+    "city": "Santiago",
+    "total": 948800,
+    "rate": 64.23,
+    "with": 609372,
+    "lon": -70.648,
+    "lat": -33.457
+  },
+  {
+    "city": "Seoul",
+    "total": 352282,
+    "rate": 79.29,
+    "with": 279308,
+    "lon": 126.978,
+    "lat": 37.566
+  },
+  {
+    "city": "Shanghai",
+    "total": 1504854,
+    "rate": 29.6,
+    "with": 445399,
+    "lon": 121.458,
+    "lat": 31.222
+  },
+  {
+    "city": "Shenyang",
+    "total": 233387,
+    "rate": 33.14,
+    "with": 77340,
+    "lon": 123.433,
+    "lat": 41.792
+  },
+  {
+    "city": "Shenzhen",
+    "total": 540962,
+    "rate": 36.02,
+    "with": 194831,
+    "lon": 114.068,
+    "lat": 22.546
+  },
+  {
+    "city": "Shijiazhuang",
+    "total": 225788,
+    "rate": 27.67,
+    "with": 62466,
+    "lon": 114.479,
+    "lat": 38.041
+  },
+  {
+    "city": "Singapore",
+    "total": 238305,
+    "rate": 56.82,
+    "with": 135397,
+    "lon": 103.85,
+    "lat": 1.29
+  },
+  {
+    "city": "Suzhou",
+    "total": 101280,
+    "rate": 39.01,
+    "with": 39509,
+    "lon": 120.595,
+    "lat": 31.304
+  },
+  {
+    "city": "Sydney",
+    "total": 1197990,
+    "rate": 83.23,
+    "with": 997068,
+    "lon": 151.207,
+    "lat": -33.868
+  },
+  {
+    "city": "Taipei",
+    "total": 110653,
+    "rate": 81.58,
+    "with": 90269,
+    "lon": 121.526,
+    "lat": 25.053
+  },
+  {
+    "city": "Taiyuan",
+    "total": 174131,
+    "rate": 32.76,
+    "with": 57037,
+    "lon": 112.56,
+    "lat": 37.869
+  },
+  {
+    "city": "Tianjin",
+    "total": 444915,
+    "rate": 28.79,
+    "with": 128095,
+    "lon": 117.177,
+    "lat": 39.142
+  },
+  {
+    "city": "Tokyo",
+    "total": 2581836,
+    "rate": 85.09,
+    "with": 2196946,
+    "lon": 139.692,
+    "lat": 35.69
+  },
+  {
+    "city": "Toronto",
+    "total": 419217,
+    "rate": 93.47,
+    "with": 391850,
+    "lon": -79.384,
+    "lat": 43.653
+  },
+  {
+    "city": "Urumqi",
+    "total": 32969,
+    "rate": 40.63,
+    "with": 13395,
+    "lon": 87.6,
+    "lat": 43.801
+  },
+  {
+    "city": "Wuhan",
+    "total": 407544,
+    "rate": 33.12,
+    "with": 134976,
+    "lon": 114.267,
+    "lat": 30.583
+  },
+  {
+    "city": "Wuxi",
+    "total": 261714,
+    "rate": 33.38,
+    "with": 87361,
+    "lon": 120.289,
+    "lat": 31.569
+  },
+  {
+    "city": "Xi'an",
+    "total": 254338,
+    "rate": 37.23,
+    "with": 94680,
+    "lon": 108.929,
+    "lat": 34.258
+  },
+  {
+    "city": "Xiamen",
+    "total": 149114,
+    "rate": 36.94,
+    "with": 55090,
+    "lon": 118.082,
+    "lat": 24.48
+  },
+  {
+    "city": "Xining",
+    "total": 43713,
+    "rate": 37.88,
+    "with": 16560,
+    "lon": 101.757,
+    "lat": 36.626
+  },
+  {
+    "city": "Yinchuan",
+    "total": 59655,
+    "rate": 34.16,
+    "with": 20380,
+    "lon": 106.273,
+    "lat": 38.468
+  },
+  {
+    "city": "Zhengzhou",
+    "total": 324292,
+    "rate": 28.14,
+    "with": 91260,
+    "lon": 113.649,
+    "lat": 34.758
+  }
+]

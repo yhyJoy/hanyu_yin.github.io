@@ -1,0 +1,103 @@
+{
+  "id": "flood-lives",
+  "exploreLabel": "Trace the flood stages",
+  "title": "Data-driven insights into flood disasters: Evaluating the impact on residents’ emotions and living spaces in the Beijing-Tianjin-Hebei region",
+  "authors": [
+    "Hanyu Yin",
+    "Cong Huang",
+    "Wenfang Tan",
+    "Rui Xiao"
+  ],
+  "year": 2025,
+  "venue": "Applied Geography",
+  "doi": "10.1016/j.apgeog.2025.103803",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "sustainability",
+    "health"
+  ],
+  "summary": "We used changes in night-time light to describe disruption during the 2023 Beijing–Tianjin–Hebei floods. We compared Weibo posting and comment sentiment across flood stages, then used points of interest and street images to distinguish the types of neighbourhoods affected.",
+  "summaryZh": "我们用夜间灯光的变化刻画 2023 年京津冀洪灾对居民生活的影响，分阶段比较微博发帖量和评论情绪。再用兴趣点和街景识别居住区、工业区、商业区、旅游区及城中村，比较不同空间的夜光损失和恢复用时。",
+  "finding": "The correlation between light loss and comment sentiment changed from −0.224 early in the flood (p = 0.149) to −0.395 later (p = 0.031). Post counts had no significant association at either stage. Residential and industrial areas generally recovered sooner than commercial and tourist areas. Urban villages with poorer building conditions were especially vulnerable.",
+  "findingZh": "夜光损失率与评论情绪的相关系数从洪灾早期的 −0.224（p = 0.149）变为后期的 −0.395（p = 0.031），而发帖量在两个阶段均未显示显著关联。居住区和工业区普遍比商业区、旅游区恢复得快，建筑条件较差的城中村更为脆弱。",
+  "methods": [
+    "Nighttime lights",
+    "Sentiment analysis",
+    "Street-view imagery"
+  ],
+  "area": "Beijing–Tianjin–Hebei",
+  "blocks": [
+    {
+      "type": "flood-stages",
+      "data": "flood-stages.json"
+    },
+    {
+      "type": "flood-comparison",
+      "data": "flood-comparison.json"
+    }
+  ],
+  "media": [
+    {
+      "type": "video",
+      "src": "assets/media/flood-phases.mp4",
+      "poster": "assets/media/flood-phases.webp",
+      "alt": "Three published maps of Weibo sentiment before the flood and during its early and later periods.",
+      "caption": "Flood-related sentiment across three stages of the 2023 event. The video shows the published stage maps in sequence.",
+      "credit": "Website animation adapted from Figure 5, Yin et al., Applied Geography (2025).",
+      "captionZh": "2023 年洪灾前、早期与后期的微博评论情绪分布。",
+      "altZh": "2023 年洪灾前、早期与后期的微博评论情绪分布。"
+    },
+    {
+      "src": "assets/figures/flood-lives-6.webp",
+      "caption": "Figure 6. How nighttime light loss relates to post volume and comment sentiment in the early and late phases of flooding.",
+      "captionZh": "图 6　洪灾早期与后期，夜光损失率与微博发帖量、评论情绪的相关性对照。",
+      "alt": "How nighttime light loss relates to post volume and comment sentiment in the early and late phases of flooding.",
+      "altZh": "洪灾早期与后期，夜光损失率与微博发帖量、评论情绪的相关性对照。",
+      "credit": "Yin et al., Applied Geography (2025)."
+    },
+    {
+      "src": "assets/figures/flood-lives-13.webp",
+      "caption": "Figure 13. Four urban villages in Baoding. Housing conditions alongside nighttime light loss and recovery.",
+      "captionZh": "图 13　保定四个城中村的住房条件、夜光受损及恢复情况。",
+      "alt": "Four urban villages in Baoding. Housing conditions alongside nighttime light loss and recovery.",
+      "altZh": "保定四个城中村的住房条件、夜光受损及恢复情况。",
+      "credit": "Yin et al., Applied Geography (2025)."
+    },
+    {
+      "src": "assets/figures/flood-lives-5.webp",
+      "caption": "Figure 5. Residents’ expressions on Weibo across stages of the flood.",
+      "alt": "Time series and summaries compare the volume and sentiment of flood-related Weibo posts.",
+      "credit": "Yin et al., Applied Geography (2025).",
+      "captionZh": "图 5　洪灾各阶段居民的线上表达。",
+      "altZh": "图 5　洪灾各阶段居民的线上表达。"
+    }
+  ],
+  "question": "When flood discussions quieten, does distress ease?",
+  "shortTitle": "After the peak of flood discussion",
+  "lead": "As Weibo posts grew less frequent, areas with greater losses of night-time light tended to have more negative comments. The link was clearest late in the 2023 flood.",
+  "related": "flood-resilience",
+  "story": {
+    "kind": "flood",
+    "data": "flood-places.json"
+  },
+  "shortTitleZh": "洪灾中的居民情绪与生活空间",
+  "questionZh": "洪灾讨论降温后，居民的负面情绪也减轻了吗？",
+  "leadZh": "2023 年京津冀洪灾后期，微博发帖量减少，但夜光损失较大的地区，评论情绪往往更负面。",
+  "areaZh": "京津冀城市群",
+  "exploreLabelZh": "查看洪灾阶段",
+  "teaser": "As Weibo posts grew less frequent, areas with greater losses of night-time light tended to have more negative comments. The link was clearest late in the 2023 flood.",
+  "teaserZh": "2023 年京津冀洪灾后期，微博发帖量减少，但夜光损失较大的地区，评论情绪往往更负面。",
+  "cover": {
+    "kind": "scene",
+    "src": "assets/covers/flood-lives-scene.webp",
+    "alt": "Residents and rescue teams in Zhuozhou, Hebei, 2 August 2023.",
+    "altZh": "2023 年 8 月 2 日河北涿州的受灾居民和救援人员",
+    "author": "China News Service",
+    "source": "https://commons.wikimedia.org/wiki/File:2023%E5%B9%B4%E6%B6%BF%E5%B7%9E%E6%B1%9B%E6%83%85_Zhuozhou_flood_02_20230802.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "context": "Declining attention can mask continued distress. The study links recovery needs to daily activity and housing conditions, especially in vulnerable urban villages. Light captures changes in activity indirectly, and online comments only represent people who posted.",
+  "contextZh": "讨论热度下降后，受灾较重地区仍可能有较强的负面情绪。恢复工作需要结合生活空间的用途和住房条件，尤其关注建筑质量较差的城中村。夜光是活动的间接指标，网络评论也仅代表发言者。"
+}

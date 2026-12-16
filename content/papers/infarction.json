@@ -1,0 +1,71 @@
+{
+  "id": "infarction",
+  "title": "Assessing myocardial infarction severity from the urban environment perspective in Wuhan, China",
+  "authors": [
+    "Yao Yao",
+    "Hanyu Yin",
+    "Changwu Xu",
+    "Dongsheng Chen",
+    "Ledi Shao",
+    "Qingfeng Guan",
+    "Ruoyu Wang"
+  ],
+  "year": 2022,
+  "venue": "Journal of Environmental Management",
+  "doi": "10.1016/j.jenvman.2022.115438",
+  "type": "Journal article",
+  "status": "Published",
+  "topics": [
+    "health",
+    "built"
+  ],
+  "summary": "We linked 1,098 myocardial infarction cases in Wuhan to healthcare, temperature, air pollution and neighbourhood data. Hospital spending was grouped into five levels as a proxy for severity. We analysed mortality separately and used an interpretable model to map community-level patterns.",
+  "summaryZh": "我们把武汉 1,098 例心肌梗死病例与医疗条件、气温、污染和社区环境等数据关联。研究将住院费用划分为五级，作为严重程度的间接指标，另行分析死亡情况，再用可解释模型估计社区之间的差异。",
+  "finding": "Cost-based severity was higher in central Wuhan and formed a ring of moderately high values in suburbs with poorer medical and transport access. Younger patients and men tended to have higher cost-based severity. Mortality followed a different pattern, with higher rates among women and older patients, particularly those over 75.",
+  "findingZh": "以住院费用衡量的严重程度在武汉中心城区较高，在医疗和交通条件不足的部分郊区又形成一圈中高值。年轻患者和男性的费用分级偏高，但死亡率呈现不同的分布，女性和高龄患者的死亡率较高，尤其是 75 岁以上人群。",
+  "methods": [
+    "Random forests",
+    "SHAP",
+    "Community mapping"
+  ],
+  "area": "Wuhan, China",
+  "media": [
+    {
+      "src": "assets/figures/infarction-5.webp",
+      "caption": "Figure 5. Estimated severity of myocardial infarction in Wuhan, using hospital costs as a proxy. The insets show patterns within the urban area.",
+      "captionZh": "图 5　武汉市心肌梗死严重程度的空间估计。研究以住院费用为代理指标，局部图展示城区内部差异。",
+      "alt": "Estimated severity of myocardial infarction in Wuhan, using hospital costs as a proxy. The insets show patterns within the urban area.",
+      "altZh": "武汉市心肌梗死严重程度的空间估计。研究以住院费用为代理指标，局部图展示城区内部差异。",
+      "credit": "Yao et al., Journal of Environmental Management (2022)."
+    },
+    {
+      "src": "assets/figures/infarction-3.webp",
+      "caption": "Figure 3. Relative contributions of factors associated with myocardial infarction severity.",
+      "alt": "Four panels show factor importance and how individual features contribute to model predictions.",
+      "credit": "Yao et al., Journal of Environmental Management (2022).",
+      "captionZh": "图 3　影响心肌梗死严重程度的各因素相对贡献。",
+      "altZh": "图 3　影响心肌梗死严重程度的各因素相对贡献。"
+    }
+  ],
+  "question": "Where do heart attack patients face greater treatment burdens?",
+  "shortTitle": "Heart attack severity in Wuhan",
+  "lead": "In a study of 1,098 cases in Wuhan, estimated severity was high in central neighbourhoods and formed a second band of elevated values around the city.",
+  "related": "aed-access",
+  "shortTitleZh": "武汉建成环境与心肌梗死严重程度",
+  "questionZh": "哪些社区的心肌梗死患者面临更重的治疗负担？",
+  "leadZh": "武汉 1,098 个病例的分析显示，中心城区与部分外围区域的严重程度估计值较高。",
+  "areaZh": "中国武汉",
+  "exploreLabelZh": "查看研究",
+  "cover": {
+    "kind": "scene",
+    "src": "assets/covers/infarction-scene.webp",
+    "alt": "Tongji Hospital in Wuhan, shown as an illustration of the local healthcare environment.",
+    "altZh": "武汉同济医院外景，用于说明当地医疗环境",
+    "author": "Wuchernchau",
+    "source": "https://commons.wikimedia.org/wiki/File:Wuhan_Tongji_Hospital.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "context": "Neighbourhoods with better medical access and living conditions tended to have lower estimated severity. The outer ring of underserved neighbourhoods merits attention alongside the city centre. Costs can also reflect treatment choices, so this area-level measure should not be used to assess an individual’s clinical condition.",
+  "contextZh": "医疗可及性和宜居性较好的地区，严重程度估计值相对较低。资源布局除了关注中心城区，还需要识别外围服务不足的地带。住院费用也受治疗选择影响，不能据此判断个体临床病情。"
+}
